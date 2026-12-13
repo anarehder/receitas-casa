@@ -1,0 +1,221 @@
+[
+  {
+    "id": "strogonoff-de-frango",
+    "nome": "Strogonoff de frango",
+    "categoria": "Prato principal",
+    "tempo": 35,
+    "porcoes": 4,
+    "descricao": "O clássico de domingo, cremoso e sem mistério.",
+    "ingredientes": [
+      { "item": "Peito de frango", "quantidade": 600, "unidade": "g", "secao": "Açougue" },
+      { "item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Alho", "quantidade": 2, "unidade": "dentes", "secao": "Hortifrúti" },
+      { "item": "Champignon", "quantidade": 1, "unidade": "vidro", "secao": "Mercearia" },
+      { "item": "Molho de tomate", "quantidade": 1, "unidade": "caixa", "secao": "Mercearia" },
+      { "item": "Creme de leite", "quantidade": 1, "unidade": "caixa", "secao": "Laticínios" },
+      { "item": "Mostarda", "quantidade": 1, "unidade": "colher", "secao": "Mercearia", "lista": false },
+      { "item": "Sal e pimenta", "quantidade": null, "unidade": "a gosto", "secao": "Mercearia", "lista": false }
+    ],
+    "preparo": [
+      "Corte o frango em cubos e tempere com sal e pimenta.",
+      "Doure o frango em uma panela com um fio de azeite. Reserve.",
+      "Na mesma panela, refogue a cebola e o alho até ficarem macios.",
+      "Volte o frango, junte o molho de tomate, a mostarda e o champignon. Cozinhe por 10 minutos.",
+      "Desligue o fogo e misture o creme de leite. Sirva com arroz e batata palha."
+    ]
+  },
+  {
+    "id": "arroz-soltinho",
+    "nome": "Arroz soltinho",
+    "categoria": "Acompanhamento",
+    "tempo": 25,
+    "porcoes": 4,
+    "descricao": "A base de quase todo almoço da semana.",
+    "ingredientes": [
+      { "item": "Arroz branco", "quantidade": 2, "unidade": "xícaras", "secao": "Mercearia" },
+      { "item": "Alho", "quantidade": 2, "unidade": "dentes", "secao": "Hortifrúti" },
+      { "item": "Água fervente", "quantidade": 4, "unidade": "xícaras", "secao": "Mercearia", "lista": false },
+      { "item": "Sal", "quantidade": null, "unidade": "a gosto", "secao": "Mercearia", "lista": false }
+    ],
+    "preparo": [
+      "Lave o arroz até a água sair quase limpa e deixe escorrer bem.",
+      "Doure o alho no óleo, junte o arroz e refogue por 2 minutos.",
+      "Acrescente a água fervente e o sal. Cozinhe em fogo baixo, com a tampa entreaberta, até secar.",
+      "Tampe e deixe descansar por 5 minutos antes de soltar com o garfo."
+    ]
+  },
+  {
+    "id": "feijao-caseiro",
+    "nome": "Feijão caseiro",
+    "categoria": "Acompanhamento",
+    "tempo": 60,
+    "porcoes": 6,
+    "descricao": "Feito na pressão, rende a semana e congela bem.",
+    "ingredientes": [
+      { "item": "Feijão carioca", "quantidade": 500, "unidade": "g", "secao": "Mercearia" },
+      { "item": "Bacon", "quantidade": 100, "unidade": "g", "secao": "Açougue" },
+      { "item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Alho", "quantidade": 3, "unidade": "dentes", "secao": "Hortifrúti" },
+      { "item": "Folha de louro", "quantidade": 2, "unidade": "un", "secao": "Mercearia" }
+    ],
+    "preparo": [
+      "Deixe o feijão de molho por pelo menos 4 horas e descarte a água.",
+      "Cozinhe na pressão com água nova e o louro por 25 minutos depois que pegar pressão.",
+      "Em outra panela, frite o bacon e refogue a cebola e o alho.",
+      "Junte duas conchas de feijão ao refogado, amasse e volte tudo para a panela. Ferva até engrossar."
+    ]
+  },
+  {
+    "id": "escondidinho-de-carne",
+    "nome": "Escondidinho de carne moída",
+    "categoria": "Prato principal",
+    "tempo": 50,
+    "porcoes": 4,
+    "descricao": "Purê de mandioca por cima, carne temperadinha por baixo.",
+    "ingredientes": [
+      { "item": "Mandioca", "quantidade": 1, "unidade": "kg", "secao": "Hortifrúti" },
+      { "item": "Carne moída", "quantidade": 500, "unidade": "g", "secao": "Açougue" },
+      { "item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Tomate", "quantidade": 2, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Leite", "quantidade": 200, "unidade": "ml", "secao": "Laticínios" },
+      { "item": "Manteiga", "quantidade": 2, "unidade": "colheres", "secao": "Laticínios", "lista": false },
+      { "item": "Queijo muçarela", "quantidade": 150, "unidade": "g", "secao": "Laticínios" }
+    ],
+    "preparo": [
+      "Cozinhe a mandioca até ficar bem macia e amasse com o leite e a manteiga.",
+      "Refogue a cebola, junte a carne moída e deixe dourar. Acrescente o tomate picado.",
+      "Em um refratário, coloque a carne, cubra com o purê e espalhe o queijo.",
+      "Leve ao forno a 200 °C por 20 minutos, até gratinar."
+    ]
+  },
+  {
+    "id": "frango-assado-com-batatas",
+    "nome": "Frango assado com batatas",
+    "categoria": "Prato principal",
+    "tempo": 70,
+    "porcoes": 4,
+    "descricao": "Tudo numa assadeira só, pouca louça.",
+    "ingredientes": [
+      { "item": "Sobrecoxa de frango", "quantidade": 1, "unidade": "kg", "secao": "Açougue" },
+      { "item": "Batata", "quantidade": 600, "unidade": "g", "secao": "Hortifrúti" },
+      { "item": "Limão", "quantidade": 2, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Alho", "quantidade": 4, "unidade": "dentes", "secao": "Hortifrúti" },
+      { "item": "Alecrim", "quantidade": 1, "unidade": "maço", "secao": "Hortifrúti" }
+    ],
+    "preparo": [
+      "Tempere o frango com limão, alho amassado, sal e alecrim. Deixe pegar gosto por 30 minutos.",
+      "Corte as batatas em gomos e espalhe na assadeira com azeite.",
+      "Coloque o frango por cima, com a pele para cima.",
+      "Asse a 200 °C por 50 minutos, regando com o caldo da assadeira na metade do tempo."
+    ]
+  },
+  {
+    "id": "macarrao-ao-pesto",
+    "nome": "Macarrão ao pesto de manjericão",
+    "categoria": "Prato principal",
+    "tempo": 20,
+    "porcoes": 3,
+    "descricao": "Para a noite em que ninguém quer cozinhar muito.",
+    "ingredientes": [
+      { "item": "Macarrão penne", "quantidade": 400, "unidade": "g", "secao": "Mercearia" },
+      { "item": "Manjericão", "quantidade": 1, "unidade": "maço", "secao": "Hortifrúti" },
+      { "item": "Queijo parmesão", "quantidade": 80, "unidade": "g", "secao": "Laticínios" },
+      { "item": "Castanha-de-caju", "quantidade": 50, "unidade": "g", "secao": "Mercearia" },
+      { "item": "Alho", "quantidade": 1, "unidade": "dente", "secao": "Hortifrúti" },
+      { "item": "Tomate-cereja", "quantidade": 1, "unidade": "bandeja", "secao": "Hortifrúti" }
+    ],
+    "preparo": [
+      "Cozinhe o macarrão em água com sal até ficar al dente.",
+      "Bata no liquidificador o manjericão, o parmesão, a castanha, o alho e azeite até formar uma pasta.",
+      "Escorra o macarrão guardando meia xícara da água do cozimento.",
+      "Misture o pesto ao macarrão, solte com a água reservada e finalize com os tomates cortados ao meio."
+    ]
+  },
+  {
+    "id": "sopa-de-abobora",
+    "nome": "Sopa de abóbora com gengibre",
+    "categoria": "Sopa",
+    "tempo": 40,
+    "porcoes": 4,
+    "descricao": "Leve, quentinha e boa para a semana inteira.",
+    "ingredientes": [
+      { "item": "Abóbora cabotiá", "quantidade": 1, "unidade": "kg", "secao": "Hortifrúti" },
+      { "item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Gengibre", "quantidade": 1, "unidade": "pedaço", "secao": "Hortifrúti" },
+      { "item": "Caldo de legumes", "quantidade": 1, "unidade": "l", "secao": "Mercearia" },
+      { "item": "Creme de leite", "quantidade": 1, "unidade": "caixa", "secao": "Laticínios" }
+    ],
+    "preparo": [
+      "Refogue a cebola e o gengibre ralado no azeite.",
+      "Junte a abóbora em cubos e o caldo. Cozinhe até a abóbora desmanchar.",
+      "Bata tudo no liquidificador e volte para a panela.",
+      "Acerte o sal e finalize com um fio de creme de leite na hora de servir."
+    ]
+  },
+  {
+    "id": "salada-de-grao-de-bico",
+    "nome": "Salada de grão-de-bico",
+    "categoria": "Salada",
+    "tempo": 15,
+    "porcoes": 4,
+    "descricao": "Fresca, colorida e aguenta bem na marmita.",
+    "ingredientes": [
+      { "item": "Grão-de-bico cozido", "quantidade": 2, "unidade": "latas", "secao": "Mercearia" },
+      { "item": "Pepino", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Tomate", "quantidade": 2, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Cebola roxa", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Salsinha", "quantidade": 1, "unidade": "maço", "secao": "Hortifrúti" },
+      { "item": "Limão", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" }
+    ],
+    "preparo": [
+      "Escorra e lave o grão-de-bico.",
+      "Pique o pepino, o tomate, a cebola roxa e a salsinha.",
+      "Misture tudo e tempere com limão, azeite, sal e pimenta.",
+      "Deixe na geladeira por 15 minutos antes de servir."
+    ]
+  },
+  {
+    "id": "omelete-de-forno",
+    "nome": "Omelete de forno com legumes",
+    "categoria": "Prato principal",
+    "tempo": 35,
+    "porcoes": 4,
+    "descricao": "Usa o que sobrou de legumes na geladeira.",
+    "ingredientes": [
+      { "item": "Ovos", "quantidade": 6, "unidade": "un", "secao": "Laticínios" },
+      { "item": "Abobrinha", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Cenoura", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Espinafre", "quantidade": 1, "unidade": "maço", "secao": "Hortifrúti" },
+      { "item": "Queijo muçarela", "quantidade": 100, "unidade": "g", "secao": "Laticínios" }
+    ],
+    "preparo": [
+      "Rale a abobrinha e a cenoura e pique o espinafre.",
+      "Bata os ovos com sal e pimenta e misture os legumes e o queijo.",
+      "Despeje em uma forma untada.",
+      "Asse a 180 °C por cerca de 25 minutos, até firmar no centro."
+    ]
+  },
+  {
+    "id": "bolo-de-banana",
+    "nome": "Bolo de banana de liquidificador",
+    "categoria": "Lanche",
+    "tempo": 50,
+    "porcoes": 10,
+    "descricao": "Para aproveitar as bananas bem maduras da fruteira.",
+    "ingredientes": [
+      { "item": "Banana nanica", "quantidade": 4, "unidade": "un", "secao": "Hortifrúti" },
+      { "item": "Ovos", "quantidade": 3, "unidade": "un", "secao": "Laticínios" },
+      { "item": "Aveia em flocos", "quantidade": 2, "unidade": "xícaras", "secao": "Mercearia" },
+      { "item": "Açúcar mascavo", "quantidade": 0.5, "unidade": "xícara", "secao": "Mercearia" },
+      { "item": "Óleo", "quantidade": 0.5, "unidade": "xícara", "secao": "Mercearia", "lista": false },
+      { "item": "Canela em pó", "quantidade": 1, "unidade": "colher", "secao": "Mercearia", "lista": false },
+      { "item": "Fermento em pó", "quantidade": 1, "unidade": "colher", "secao": "Mercearia", "lista": false }
+    ],
+    "preparo": [
+      "Bata no liquidificador as bananas, os ovos, o óleo e o açúcar.",
+      "Junte a aveia e a canela e bata mais um pouco.",
+      "Misture o fermento com uma colher, sem bater.",
+      "Asse em forma untada a 180 °C por 35 a 40 minutos."
+    ]
+  }
+]

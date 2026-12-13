@@ -1,0 +1,19 @@
+{
+  "lanches": [
+    { "item": "Pão de forma integral", "quantidade": "2 pacotes" },
+    { "item": "Banana", "quantidade": "1 penca" },
+    { "item": "Maçã", "quantidade": "6 un" },
+    { "item": "Iogurte natural", "quantidade": "4 potes" },
+    { "item": "Queijo minas", "quantidade": "1 peça" },
+    { "item": "Peito de peru", "quantidade": "200 g" },
+    { "item": "Leite", "quantidade": "6 l" },
+    { "item": "Café", "quantidade": "1 pacote" },
+    { "item": "Granola", "quantidade": "1 pacote" },
+    { "item": "Biscoito de arroz", "quantidade": "2 pacotes" },
+    { "item": "Castanhas", "quantidade": "1 pacote" }
+  ],
+  "extras": [
+    { "item": "Batata palha", "quantidade": "1 pacote" },
+    { "item": "Azeite", "quantidade": "1 garrafa" }
+  ]
+}

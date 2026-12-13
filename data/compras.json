@@ -1,0 +1,603 @@
+{
+  "exemplo": true,
+  "cupons": [
+    {
+      "data": "2026-09-05",
+      "mercado": "Mercado do Bairro",
+      "itens": [
+        {
+          "item": "Cebola",
+          "secao": "Hortifrúti",
+          "valor": 5.53
+        },
+        {
+          "item": "Batata",
+          "secao": "Hortifrúti",
+          "valor": 9.0
+        },
+        {
+          "item": "Peito de frango",
+          "secao": "Açougue",
+          "valor": 25.82
+        },
+        {
+          "item": "Carne moída",
+          "secao": "Açougue",
+          "valor": 32.9
+        },
+        {
+          "item": "Bacon",
+          "secao": "Açougue",
+          "valor": 11.8
+        },
+        {
+          "item": "Leite",
+          "secao": "Laticínios",
+          "valor": 27.13
+        },
+        {
+          "item": "Iogurte natural",
+          "secao": "Laticínios",
+          "valor": 14.69
+        },
+        {
+          "item": "Arroz branco 5kg",
+          "secao": "Mercearia",
+          "valor": 29.14
+        },
+        {
+          "item": "Feijão carioca",
+          "secao": "Mercearia",
+          "valor": 8.89
+        },
+        {
+          "item": "Granola",
+          "secao": "Mercearia",
+          "valor": 17.73
+        },
+        {
+          "item": "Pão de forma integral",
+          "secao": "Padaria",
+          "valor": 11.57
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 8.27
+        }
+      ],
+      "total": 202.47
+    },
+    {
+      "data": "2026-09-19",
+      "mercado": "Hortifruti Central",
+      "itens": [
+        {
+          "item": "Cebola",
+          "secao": "Hortifrúti",
+          "valor": 5.44
+        },
+        {
+          "item": "Banana",
+          "secao": "Hortifrúti",
+          "valor": 7.31
+        },
+        {
+          "item": "Peito de frango",
+          "secao": "Açougue",
+          "valor": 24.69
+        },
+        {
+          "item": "Sobrecoxa de frango",
+          "secao": "Açougue",
+          "valor": 20.72
+        },
+        {
+          "item": "Iogurte natural",
+          "secao": "Laticínios",
+          "valor": 15.08
+        },
+        {
+          "item": "Creme de leite",
+          "secao": "Laticínios",
+          "valor": 4.6
+        },
+        {
+          "item": "Queijo muçarela",
+          "secao": "Laticínios",
+          "valor": 17.18
+        },
+        {
+          "item": "Café",
+          "secao": "Mercearia",
+          "valor": 18.18
+        },
+        {
+          "item": "Granola",
+          "secao": "Mercearia",
+          "valor": 14.65
+        },
+        {
+          "item": "Pão de forma integral",
+          "secao": "Padaria",
+          "valor": 12.42
+        },
+        {
+          "item": "Sabão em pó",
+          "secao": "Limpeza",
+          "valor": 24.2
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 10.19
+        },
+        {
+          "item": "Detergente",
+          "secao": "Limpeza",
+          "valor": 2.7
+        }
+      ],
+      "total": 177.36
+    },
+    {
+      "data": "2026-10-03",
+      "mercado": "Atacadão Sul",
+      "itens": [
+        {
+          "item": "Cebola",
+          "secao": "Hortifrúti",
+          "valor": 5.12
+        },
+        {
+          "item": "Limão",
+          "secao": "Hortifrúti",
+          "valor": 4.08
+        },
+        {
+          "item": "Peito de frango",
+          "secao": "Açougue",
+          "valor": 21.05
+        },
+        {
+          "item": "Sobrecoxa de frango",
+          "secao": "Açougue",
+          "valor": 20.69
+        },
+        {
+          "item": "Queijo muçarela",
+          "secao": "Laticínios",
+          "valor": 17.72
+        },
+        {
+          "item": "Ovos",
+          "secao": "Laticínios",
+          "valor": 16.62
+        },
+        {
+          "item": "Arroz branco 5kg",
+          "secao": "Mercearia",
+          "valor": 31.7
+        },
+        {
+          "item": "Granola",
+          "secao": "Mercearia",
+          "valor": 15.79
+        },
+        {
+          "item": "Pão de forma integral",
+          "secao": "Padaria",
+          "valor": 12.89
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 8.64
+        },
+        {
+          "item": "Sabão em pó",
+          "secao": "Limpeza",
+          "valor": 24.81
+        }
+      ],
+      "total": 179.11
+    },
+    {
+      "data": "2026-10-17",
+      "mercado": "Mercado do Bairro",
+      "itens": [
+        {
+          "item": "Abóbora cabotiá",
+          "secao": "Hortifrúti",
+          "valor": 7.81
+        },
+        {
+          "item": "Banana",
+          "secao": "Hortifrúti",
+          "valor": 7.26
+        },
+        {
+          "item": "Batata",
+          "secao": "Hortifrúti",
+          "valor": 10.03
+        },
+        {
+          "item": "Sobrecoxa de frango",
+          "secao": "Açougue",
+          "valor": 18.55
+        },
+        {
+          "item": "Creme de leite",
+          "secao": "Laticínios",
+          "valor": 4.19
+        },
+        {
+          "item": "Arroz branco 5kg",
+          "secao": "Mercearia",
+          "valor": 28.24
+        },
+        {
+          "item": "Feijão carioca",
+          "secao": "Mercearia",
+          "valor": 9.23
+        },
+        {
+          "item": "Biscoito de arroz",
+          "secao": "Padaria",
+          "valor": 8.7
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 10.2
+        },
+        {
+          "item": "Sabão em pó",
+          "secao": "Limpeza",
+          "valor": 26.66
+        }
+      ],
+      "total": 130.87
+    },
+    {
+      "data": "2026-10-28",
+      "mercado": "Hortifruti Central",
+      "itens": [
+        {
+          "item": "Batata",
+          "secao": "Hortifrúti",
+          "valor": 9.02
+        },
+        {
+          "item": "Tomate",
+          "secao": "Hortifrúti",
+          "valor": 7.97
+        },
+        {
+          "item": "Carne moída",
+          "secao": "Açougue",
+          "valor": 38.22
+        },
+        {
+          "item": "Peito de frango",
+          "secao": "Açougue",
+          "valor": 21.65
+        },
+        {
+          "item": "Bacon",
+          "secao": "Açougue",
+          "valor": 12.42
+        },
+        {
+          "item": "Creme de leite",
+          "secao": "Laticínios",
+          "valor": 4.34
+        },
+        {
+          "item": "Azeite",
+          "secao": "Mercearia",
+          "valor": 42.8
+        },
+        {
+          "item": "Café",
+          "secao": "Mercearia",
+          "valor": 19.45
+        },
+        {
+          "item": "Feijão carioca",
+          "secao": "Mercearia",
+          "valor": 9.38
+        },
+        {
+          "item": "Biscoito de arroz",
+          "secao": "Padaria",
+          "valor": 8.77
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 8.9
+        },
+        {
+          "item": "Sabão em pó",
+          "secao": "Limpeza",
+          "valor": 23.05
+        },
+        {
+          "item": "Detergente",
+          "secao": "Limpeza",
+          "valor": 3.07
+        }
+      ],
+      "total": 209.04
+    },
+    {
+      "data": "2026-11-07",
+      "mercado": "Atacadão Sul",
+      "itens": [
+        {
+          "item": "Batata",
+          "secao": "Hortifrúti",
+          "valor": 8.99
+        },
+        {
+          "item": "Bacon",
+          "secao": "Açougue",
+          "valor": 12.04
+        },
+        {
+          "item": "Ovos",
+          "secao": "Laticínios",
+          "valor": 14.72
+        },
+        {
+          "item": "Leite",
+          "secao": "Laticínios",
+          "valor": 30.63
+        },
+        {
+          "item": "Arroz branco 5kg",
+          "secao": "Mercearia",
+          "valor": 25.6
+        },
+        {
+          "item": "Café",
+          "secao": "Mercearia",
+          "valor": 17.99
+        },
+        {
+          "item": "Granola",
+          "secao": "Mercearia",
+          "valor": 15.41
+        },
+        {
+          "item": "Biscoito de arroz",
+          "secao": "Padaria",
+          "valor": 7.94
+        },
+        {
+          "item": "Pão de forma integral",
+          "secao": "Padaria",
+          "valor": 11.05
+        },
+        {
+          "item": "Sabão em pó",
+          "secao": "Limpeza",
+          "valor": 25.42
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 8.2
+        }
+      ],
+      "total": 177.99
+    },
+    {
+      "data": "2026-11-21",
+      "mercado": "Mercado do Bairro",
+      "itens": [
+        {
+          "item": "Abóbora cabotiá",
+          "secao": "Hortifrúti",
+          "valor": 8.57
+        },
+        {
+          "item": "Carne moída",
+          "secao": "Açougue",
+          "valor": 31.25
+        },
+        {
+          "item": "Sobrecoxa de frango",
+          "secao": "Açougue",
+          "valor": 22.64
+        },
+        {
+          "item": "Queijo muçarela",
+          "secao": "Laticínios",
+          "valor": 17.5
+        },
+        {
+          "item": "Iogurte natural",
+          "secao": "Laticínios",
+          "valor": 13.24
+        },
+        {
+          "item": "Ovos",
+          "secao": "Laticínios",
+          "valor": 16.41
+        },
+        {
+          "item": "Arroz branco 5kg",
+          "secao": "Mercearia",
+          "valor": 31.45
+        },
+        {
+          "item": "Café",
+          "secao": "Mercearia",
+          "valor": 18.69
+        },
+        {
+          "item": "Azeite",
+          "secao": "Mercearia",
+          "valor": 38.13
+        },
+        {
+          "item": "Pão de forma integral",
+          "secao": "Padaria",
+          "valor": 13.11
+        },
+        {
+          "item": "Biscoito de arroz",
+          "secao": "Padaria",
+          "valor": 8.62
+        },
+        {
+          "item": "Detergente",
+          "secao": "Limpeza",
+          "valor": 2.87
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 8.07
+        },
+        {
+          "item": "Sabão em pó",
+          "secao": "Limpeza",
+          "valor": 22.58
+        }
+      ],
+      "total": 253.13
+    },
+    {
+      "data": "2026-12-05",
+      "mercado": "Hortifruti Central",
+      "itens": [
+        {
+          "item": "Maçã",
+          "secao": "Hortifrúti",
+          "valor": 10.81
+        },
+        {
+          "item": "Cebola",
+          "secao": "Hortifrúti",
+          "valor": 5.47
+        },
+        {
+          "item": "Bacon",
+          "secao": "Açougue",
+          "valor": 14.68
+        },
+        {
+          "item": "Sobrecoxa de frango",
+          "secao": "Açougue",
+          "valor": 22.66
+        },
+        {
+          "item": "Leite",
+          "secao": "Laticínios",
+          "valor": 27.21
+        },
+        {
+          "item": "Iogurte natural",
+          "secao": "Laticínios",
+          "valor": 14.86
+        },
+        {
+          "item": "Feijão carioca",
+          "secao": "Mercearia",
+          "valor": 9.4
+        },
+        {
+          "item": "Macarrão penne",
+          "secao": "Mercearia",
+          "valor": 7.31
+        },
+        {
+          "item": "Biscoito de arroz",
+          "secao": "Padaria",
+          "valor": 8.79
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 9.87
+        },
+        {
+          "item": "Detergente",
+          "secao": "Limpeza",
+          "valor": 2.7
+        }
+      ],
+      "total": 133.76
+    },
+    {
+      "data": "2026-12-12",
+      "mercado": "Atacadão Sul",
+      "itens": [
+        {
+          "item": "Batata",
+          "secao": "Hortifrúti",
+          "valor": 11.0
+        },
+        {
+          "item": "Maçã",
+          "secao": "Hortifrúti",
+          "valor": 11.5
+        },
+        {
+          "item": "Sobrecoxa de frango",
+          "secao": "Açougue",
+          "valor": 20.21
+        },
+        {
+          "item": "Peito de frango",
+          "secao": "Açougue",
+          "valor": 24.87
+        },
+        {
+          "item": "Carne moída",
+          "secao": "Açougue",
+          "valor": 31.78
+        },
+        {
+          "item": "Iogurte natural",
+          "secao": "Laticínios",
+          "valor": 16.76
+        },
+        {
+          "item": "Feijão carioca",
+          "secao": "Mercearia",
+          "valor": 9.32
+        },
+        {
+          "item": "Pão de forma integral",
+          "secao": "Padaria",
+          "valor": 12.67
+        },
+        {
+          "item": "Biscoito de arroz",
+          "secao": "Padaria",
+          "valor": 7.7
+        },
+        {
+          "item": "Papel toalha",
+          "secao": "Limpeza",
+          "valor": 8.04
+        },
+        {
+          "item": "Detergente",
+          "secao": "Limpeza",
+          "valor": 3.31
+        },
+        {
+          "item": "Sabão em pó",
+          "secao": "Limpeza",
+          "valor": 26.45
+        }
+      ],
+      "total": 183.61
+    }
+  ]
+}

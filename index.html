@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receitas da casa</title>
+  <meta name="description" content="Livro de receitas, cardápio da semana e lista de compras da casa.">
+  <meta name="theme-color" content="#7089E6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a class="marca" href="#cardapio" aria-label="Receitas da casa, ir para o cardápio">
+      <svg class="marca-icone" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="11" fill="#D2DAF6"/>
+        <path d="M10 21h20a10 10 0 0 1-20 0Z" fill="#7089E6"/>
+        <path d="M15 16c0-2 2-2 2-4M20 16c0-2 2-2 2-4M25 16c0-2 2-2 2-4" stroke="#7089E6" stroke-width="2" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span>Receitas da casa</span>
+    </a>
+    <nav class="abas" aria-label="Seções">
+      <a href="#cardapio" data-aba="cardapio">Cardápio</a>
+      <a href="#receitas" data-aba="receitas">Receitas</a>
+      <a href="#lista" data-aba="lista">Lista<span class="longo"> de compras</span></a>
+      <a href="#gastos" data-aba="gastos">Gastos</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <!-- Cardápio -->
+    <section class="vista" id="vista-cardapio" aria-labelledby="titulo-hoje">
+      <div class="toalha">
+        <div class="hoje">
+          <p class="hoje-dia" id="hoje-dia"></p>
+          <h1 class="hoje-titulo" id="titulo-hoje">Carregando o cardápio…</h1>
+          <div class="hoje-refeicoes" id="hoje-refeicoes"></div>
+        </div>
+      </div>
+
+      <div class="faixa">
+        <div class="cabeca">
+          <h2>A semana</h2>
+          <p class="sub" id="semana-nome"></p>
+        </div>
+        <ol class="semana" id="semana"></ol>
+      </div>
+    </section>
+
+    <!-- Receitas -->
+    <section class="vista" id="vista-receitas" aria-labelledby="titulo-receitas" hidden>
+      <div class="faixa">
+        <div class="cabeca">
+          <h1 id="titulo-receitas">Receitas</h1>
+          <p class="sub" id="receitas-total"></p>
+        </div>
+        <div class="filtros">
+          <label class="busca">
+            <span class="sr">Buscar receita ou ingrediente</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input type="search" id="busca" placeholder="Buscar por nome ou ingrediente" autocomplete="off">
+          </label>
+          <div class="categorias" id="categorias" role="group" aria-label="Filtrar por categoria"></div>
+        </div>
+        <ul class="indice" id="indice"></ul>
+        <p class="vazio" id="sem-resultado" hidden>Nenhuma receita com esse nome ou ingrediente. Tente outra palavra ou limpe o filtro.</p>
+      </div>
+    </section>
+
+    <!-- Receita -->
+    <article class="vista" id="vista-receita" hidden>
+      <div class="faixa" id="receita"></div>
+    </article>
+
+    <!-- Lista -->
+    <section class="vista" id="vista-lista" aria-labelledby="titulo-lista" hidden>
+      <div class="faixa">
+        <div class="cabeca cabeca-lista">
+          <div>
+            <h1 id="titulo-lista">Lista de compras</h1>
+            <p class="sub">Montada a partir do cardápio da semana, mais os lanches de sempre.</p>
+          </div>
+          <button class="botao" id="copiar" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+            Copiar lista
+          </button>
+        </div>
+        <div class="listas">
+          <div class="lista-bloco">
+            <h2>Do cardápio da semana</h2>
+            <div id="lista-cardapio"></div>
+          </div>
+          <div class="lista-bloco lista-lanches">
+            <h2>Lanches de sempre</h2>
+            <ul class="itens" id="lista-lanches"></ul>
+            <h3 class="extras-titulo">Também comprar</h3>
+            <ul class="itens" id="lista-extras"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Gastos -->
+    <section class="vista" id="vista-gastos" aria-labelledby="titulo-gastos" hidden>
+      <div class="faixa">
+        <div class="cabeca">
+          <h1 id="titulo-gastos">Gastos</h1>
+          <p class="sub">A partir dos cupons fiscais registrados em <code>data/compras.json</code>.</p>
+        </div>
+        <p class="nota-exemplo" id="nota-exemplo" hidden>Estes cupons são de exemplo. Troque pelos seus em <code>data/compras.json</code>.</p>
+        <div class="numeros" id="numeros"></div>
+
+        <figure class="grafico">
+          <figcaption>
+            <h2>Total por mês</h2>
+            <button class="link" type="button" id="alternar-tabela" aria-expanded="false">Ver como tabela</button>
+          </figcaption>
+          <div class="grafico-area" id="grafico-meses"></div>
+          <div class="tabela-wrap" id="tabela-meses" hidden></div>
+        </figure>
+
+        <div class="gastos-colunas">
+          <figure class="grafico">
+            <figcaption><h2 id="titulo-secoes">Por seção</h2></figcaption>
+            <div id="grafico-secoes"></div>
+          </figure>
+          <div class="cupons">
+            <h2>Cupons</h2>
+            <ul id="cupons"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="dica" id="dica" role="tooltip" hidden></div>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
