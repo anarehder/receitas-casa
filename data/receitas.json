@@ -1477,5 +1477,92 @@
       "Cozinhe por 5 minutos, desligue o fogo e misture o creme de leite."
     ],
     "servir": "Arroz e batata palha."
+  },
+  {
+    "id": "lasanha-de-carne-moida",
+    "nome": "Lasanha de carne moída com molho branco",
+    "categoria": "Prato principal",
+    "tempo": 70,
+    "porcoes": 4,
+    "descricao": "Camadas de bolonhesa e molho branco, gratinada com queijo. Rende para 3 com uma sobra.",
+    "ingredientes": [
+      {
+        "item": "Massa de lasanha pré-cozida",
+        "quantidade": 250,
+        "unidade": "g",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Carne moída",
+        "quantidade": 500,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Molho de tomate",
+        "quantidade": 2,
+        "unidade": "caixas",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Leite",
+        "quantidade": 500,
+        "unidade": "ml",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Manteiga",
+        "quantidade": 2,
+        "unidade": "colheres de sopa",
+        "secao": "Laticínios",
+        "lista": false
+      },
+      {
+        "item": "Farinha de trigo",
+        "quantidade": 2,
+        "unidade": "colheres de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Queijo muçarela fatiado",
+        "quantidade": 200,
+        "unidade": "g",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Queijo parmesão",
+        "quantidade": 50,
+        "unidade": "g",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Sal, pimenta e noz-moscada",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Refogue a cebola e o alho, junte a carne moída e deixe dourar.",
+      "Acrescente o molho de tomate e cozinhe por 10 minutos. Acerte o sal.",
+      "Para o molho branco, derreta a manteiga, junte a farinha e mexa por 1 minuto. Acrescente o leite aos poucos, mexendo até engrossar, e tempere com sal e noz-moscada.",
+      "Em um refratário, faça camadas: um pouco de bolonhesa, massa, molho branco e muçarela. Repita até acabar, terminando com molho branco.",
+      "Cubra com o parmesão e leve ao forno a 200 °C por 30 minutos, até gratinar. Espere 10 minutos antes de cortar."
+    ],
+    "servir": "Uma salada verde. Dá para montar na véspera e guardar na geladeira."
   }
 ]
