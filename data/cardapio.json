@@ -20,7 +20,7 @@
           "almoco": [
             "arroz-soltinho",
             "feijao-caseiro",
-            "bife-acebolado",
+            "frango-empanado-air-fryer",
             "banana-da-terra-frita"
           ],
           "jantar": [
@@ -33,12 +33,11 @@
           "almoco": [
             "arroz-soltinho",
             "feijao-caseiro",
-            "frango-empanado-air-fryer",
-            "batata-palito-air-fryer"
+            "bife-acebolado",
+            "batata-palito-air-fryer",
+            "couve-flor-gratinada"
           ],
-          "jantar": [
-            "sanduiche-de-coracaozinho"
-          ]
+          "nota_jantar": "Resto do almoço"
         },
         {
           "dia": "Quinta",
@@ -46,10 +45,11 @@
           "almoco": [
             "arroz-soltinho",
             "feijao-caseiro",
-            "frango-assado-mostarda-limao",
-            "couve-flor-gratinada"
+            "strogonoff-de-frango"
           ],
-          "nota_jantar": "Resto do almoço"
+          "jantar": [
+            "sanduiche-de-coracaozinho"
+          ]
         },
         {
           "dia": "Fim de semana",
@@ -80,8 +80,7 @@
           "almoco": [
             "arroz-soltinho",
             "feijao-caseiro",
-            "frango-assado-mostarda-limao",
-            "cabotia-assada"
+            "costelinha-com-mandioca"
           ],
           "nota_jantar": "Resto do almoço"
         },
@@ -91,7 +90,8 @@
           "almoco": [
             "arroz-soltinho",
             "feijao-caseiro",
-            "carne-de-panela"
+            "frango-assado-mostarda-limao",
+            "cabotia-assada"
           ],
           "jantar": [
             "sanduiche-de-coracaozinho"
@@ -103,12 +103,10 @@
           "almoco": [
             "arroz-soltinho",
             "feijao-caseiro",
-            "frango-empanado-air-fryer",
+            "bife-a-milanesa",
             "banana-da-terra-frita"
           ],
-          "jantar": [
-            "macarrao-com-sardinha"
-          ]
+          "nota_jantar": "Resto do almoço"
         },
         {
           "dia": "Quinta",
@@ -116,11 +114,11 @@
           "almoco": [
             "arroz-soltinho",
             "feijao-caseiro",
-            "bife-acebolado",
-            "batata-palito-air-fryer",
-            "couve-flor-gratinada"
+            "strogonoff-de-carne"
           ],
-          "nota_jantar": "Resto do almoço"
+          "jantar": [
+            "macarrao-com-sardinha"
+          ]
         },
         {
           "dia": "Fim de semana",
@@ -128,6 +126,7 @@
           "almoco": [
             "arroz-soltinho",
             "peixe-grelhado",
+            "couve-flor-gratinada",
             "batata-palito-air-fryer"
           ],
           "opcional": true,

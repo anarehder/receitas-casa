@@ -4,12 +4,12 @@
     "nome": "Strogonoff de frango",
     "categoria": "Prato principal",
     "tempo": 35,
-    "porcoes": 4,
-    "descricao": "O clássico de domingo, cremoso e sem mistério.",
+    "porcoes": 3,
+    "descricao": "O clássico cremoso e sem mistério.",
     "ingredientes": [
       {
         "item": "Peito de frango",
-        "quantidade": 600,
+        "quantidade": 500,
         "unidade": "g",
         "secao": "Açougue"
       },
@@ -56,6 +56,12 @@
         "unidade": "a gosto",
         "secao": "Mercearia",
         "lista": false
+      },
+      {
+        "item": "Batata palha",
+        "quantidade": 1,
+        "unidade": "pacote",
+        "secao": "Mercearia"
       }
     ],
     "preparo": [
@@ -1299,5 +1305,189 @@
       "Grelhe por 3 a 4 minutos de cada lado, sem mexer até soltar sozinho."
     ],
     "servir": "Arroz, cabotiá assada ou couve-flor gratinada."
+  },
+  {
+    "id": "costelinha-com-mandioca",
+    "nome": "Costelinha com mandioca",
+    "categoria": "Prato principal",
+    "tempo": 60,
+    "porcoes": 3,
+    "descricao": "Costelinha de porco na pressão, com a mandioca terminando no caldo.",
+    "ingredientes": [
+      {
+        "item": "Costelinha suína",
+        "quantidade": 800,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Mandioca",
+        "quantidade": 500,
+        "unidade": "g",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 3,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Limão",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Colorau",
+        "quantidade": 1,
+        "unidade": "colher de chá",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Sal, pimenta e óleo",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Corte a costelinha em pedaços e tempere com limão, alho, sal, pimenta e colorau. Deixe pegar gosto por 30 minutos.",
+      "Doure bem a costelinha na panela de pressão com um fio de óleo, em partes.",
+      "Junte a cebola picada, cubra com água quente e cozinhe por 25 minutos depois que pegar pressão.",
+      "Tire a pressão, acrescente a mandioca em pedaços e cozinhe com a panela tampada por mais 10 minutos de pressão.",
+      "Abra e deixe o caldo apurar por alguns minutos, até engrossar."
+    ],
+    "servir": "Arroz, feijão e couve refogada ou salada."
+  },
+  {
+    "id": "bife-a-milanesa",
+    "nome": "Bife à milanesa",
+    "categoria": "Prato principal",
+    "tempo": 25,
+    "porcoes": 3,
+    "descricao": "A carne vermelha empanada, na air fryer ou na frigideira.",
+    "ingredientes": [
+      {
+        "item": "Bife de patinho fino",
+        "quantidade": 450,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Ovos",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Farinha de trigo",
+        "quantidade": 3,
+        "unidade": "colheres de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Farinha de rosca",
+        "quantidade": 1,
+        "unidade": "xícara",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Sal, alho e óleo",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Bata levemente os bifes para afinar e tempere com sal e alho.",
+      "Passe na farinha de trigo, no ovo batido e na farinha de rosca, apertando bem.",
+      "Air fryer: coloque um fio de óleo por cima e asse a 200 °C por 10 a 12 minutos, virando na metade.",
+      "Frigideira: frite em óleo quente por 2 a 3 minutos de cada lado e escorra em papel-toalha."
+    ],
+    "servir": "Arroz, feijão e batata em palitos ou banana frita."
+  },
+  {
+    "id": "strogonoff-de-carne",
+    "nome": "Strogonoff de carne",
+    "categoria": "Prato principal",
+    "tempo": 30,
+    "porcoes": 3,
+    "descricao": "A versão de carne, com champignon e batata palha.",
+    "ingredientes": [
+      {
+        "item": "Alcatra em tiras",
+        "quantidade": 500,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Champignon",
+        "quantidade": 1,
+        "unidade": "vidro",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Molho de tomate",
+        "quantidade": 1,
+        "unidade": "caixa",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Creme de leite",
+        "quantidade": 1,
+        "unidade": "caixa",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Ketchup e mostarda",
+        "quantidade": 1,
+        "unidade": "colher de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Batata palha",
+        "quantidade": 1,
+        "unidade": "pacote",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Sal e pimenta",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Tempere a carne com sal e pimenta.",
+      "Doure em frigideira bem quente, em partes, para não soltar água. Reserve.",
+      "Refogue a cebola e o alho, volte a carne e junte o molho de tomate, o champignon, o ketchup e a mostarda.",
+      "Cozinhe por 5 minutos, desligue o fogo e misture o creme de leite."
+    ],
+    "servir": "Arroz e batata palha."
   }
 ]
