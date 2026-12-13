@@ -7,14 +7,56 @@
     "porcoes": 4,
     "descricao": "O clássico de domingo, cremoso e sem mistério.",
     "ingredientes": [
-      { "item": "Peito de frango", "quantidade": 600, "unidade": "g", "secao": "Açougue" },
-      { "item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Alho", "quantidade": 2, "unidade": "dentes", "secao": "Hortifrúti" },
-      { "item": "Champignon", "quantidade": 1, "unidade": "vidro", "secao": "Mercearia" },
-      { "item": "Molho de tomate", "quantidade": 1, "unidade": "caixa", "secao": "Mercearia" },
-      { "item": "Creme de leite", "quantidade": 1, "unidade": "caixa", "secao": "Laticínios" },
-      { "item": "Mostarda", "quantidade": 1, "unidade": "colher", "secao": "Mercearia", "lista": false },
-      { "item": "Sal e pimenta", "quantidade": null, "unidade": "a gosto", "secao": "Mercearia", "lista": false }
+      {
+        "item": "Peito de frango",
+        "quantidade": 600,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Champignon",
+        "quantidade": 1,
+        "unidade": "vidro",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Molho de tomate",
+        "quantidade": 1,
+        "unidade": "caixa",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Creme de leite",
+        "quantidade": 1,
+        "unidade": "caixa",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Mostarda",
+        "quantidade": 1,
+        "unidade": "colher",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Sal e pimenta",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
     ],
     "preparo": [
       "Corte o frango em cubos e tempere com sal e pimenta.",
@@ -29,20 +71,43 @@
     "nome": "Arroz soltinho",
     "categoria": "Acompanhamento",
     "tempo": 25,
-    "porcoes": 4,
-    "descricao": "A base de quase todo almoço da semana.",
+    "porcoes": 12,
+    "descricao": "Uma leva só para os almoços da semana. Divida em porções e congele as dos últimos dias.",
     "ingredientes": [
-      { "item": "Arroz branco", "quantidade": 2, "unidade": "xícaras", "secao": "Mercearia" },
-      { "item": "Alho", "quantidade": 2, "unidade": "dentes", "secao": "Hortifrúti" },
-      { "item": "Água fervente", "quantidade": 4, "unidade": "xícaras", "secao": "Mercearia", "lista": false },
-      { "item": "Sal", "quantidade": null, "unidade": "a gosto", "secao": "Mercearia", "lista": false }
+      {
+        "item": "Arroz branco",
+        "quantidade": 4,
+        "unidade": "xícaras",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 3,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Água fervente",
+        "quantidade": 8,
+        "unidade": "xícaras",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Sal",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
     ],
     "preparo": [
       "Lave o arroz até a água sair quase limpa e deixe escorrer bem.",
       "Doure o alho no óleo, junte o arroz e refogue por 2 minutos.",
       "Acrescente a água fervente e o sal. Cozinhe em fogo baixo, com a tampa entreaberta, até secar.",
       "Tampe e deixe descansar por 5 minutos antes de soltar com o garfo."
-    ]
+    ],
+    "porSemana": true
   },
   {
     "id": "feijao-caseiro",
@@ -52,18 +117,44 @@
     "porcoes": 6,
     "descricao": "Feito na pressão, rende a semana e congela bem.",
     "ingredientes": [
-      { "item": "Feijão carioca", "quantidade": 500, "unidade": "g", "secao": "Mercearia" },
-      { "item": "Bacon", "quantidade": 100, "unidade": "g", "secao": "Açougue" },
-      { "item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Alho", "quantidade": 3, "unidade": "dentes", "secao": "Hortifrúti" },
-      { "item": "Folha de louro", "quantidade": 2, "unidade": "un", "secao": "Mercearia" }
+      {
+        "item": "Feijão carioca",
+        "quantidade": 500,
+        "unidade": "g",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Bacon",
+        "quantidade": 100,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 3,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Folha de louro",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Mercearia"
+      }
     ],
     "preparo": [
       "Deixe o feijão de molho por pelo menos 4 horas e descarte a água.",
       "Cozinhe na pressão com água nova e o louro por 25 minutos depois que pegar pressão.",
       "Em outra panela, frite o bacon e refogue a cebola e o alho.",
       "Junte duas conchas de feijão ao refogado, amasse e volte tudo para a panela. Ferva até engrossar."
-    ]
+    ],
+    "porSemana": true
   },
   {
     "id": "escondidinho-de-carne",
@@ -73,13 +164,49 @@
     "porcoes": 4,
     "descricao": "Purê de mandioca por cima, carne temperadinha por baixo.",
     "ingredientes": [
-      { "item": "Mandioca", "quantidade": 1, "unidade": "kg", "secao": "Hortifrúti" },
-      { "item": "Carne moída", "quantidade": 500, "unidade": "g", "secao": "Açougue" },
-      { "item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Tomate", "quantidade": 2, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Leite", "quantidade": 200, "unidade": "ml", "secao": "Laticínios" },
-      { "item": "Manteiga", "quantidade": 2, "unidade": "colheres", "secao": "Laticínios", "lista": false },
-      { "item": "Queijo muçarela", "quantidade": 150, "unidade": "g", "secao": "Laticínios" }
+      {
+        "item": "Mandioca",
+        "quantidade": 1,
+        "unidade": "kg",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Carne moída",
+        "quantidade": 500,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Tomate",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Leite",
+        "quantidade": 200,
+        "unidade": "ml",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Manteiga",
+        "quantidade": 2,
+        "unidade": "colheres",
+        "secao": "Laticínios",
+        "lista": false
+      },
+      {
+        "item": "Queijo muçarela",
+        "quantidade": 150,
+        "unidade": "g",
+        "secao": "Laticínios"
+      }
     ],
     "preparo": [
       "Cozinhe a mandioca até ficar bem macia e amasse com o leite e a manteiga.",
@@ -96,11 +223,36 @@
     "porcoes": 4,
     "descricao": "Tudo numa assadeira só, pouca louça.",
     "ingredientes": [
-      { "item": "Sobrecoxa de frango", "quantidade": 1, "unidade": "kg", "secao": "Açougue" },
-      { "item": "Batata", "quantidade": 600, "unidade": "g", "secao": "Hortifrúti" },
-      { "item": "Limão", "quantidade": 2, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Alho", "quantidade": 4, "unidade": "dentes", "secao": "Hortifrúti" },
-      { "item": "Alecrim", "quantidade": 1, "unidade": "maço", "secao": "Hortifrúti" }
+      {
+        "item": "Sobrecoxa de frango",
+        "quantidade": 1,
+        "unidade": "kg",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Batata",
+        "quantidade": 600,
+        "unidade": "g",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Limão",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 4,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alecrim",
+        "quantidade": 1,
+        "unidade": "maço",
+        "secao": "Hortifrúti"
+      }
     ],
     "preparo": [
       "Tempere o frango com limão, alho amassado, sal e alecrim. Deixe pegar gosto por 30 minutos.",
@@ -117,12 +269,42 @@
     "porcoes": 3,
     "descricao": "Para a noite em que ninguém quer cozinhar muito.",
     "ingredientes": [
-      { "item": "Macarrão penne", "quantidade": 400, "unidade": "g", "secao": "Mercearia" },
-      { "item": "Manjericão", "quantidade": 1, "unidade": "maço", "secao": "Hortifrúti" },
-      { "item": "Queijo parmesão", "quantidade": 80, "unidade": "g", "secao": "Laticínios" },
-      { "item": "Castanha-de-caju", "quantidade": 50, "unidade": "g", "secao": "Mercearia" },
-      { "item": "Alho", "quantidade": 1, "unidade": "dente", "secao": "Hortifrúti" },
-      { "item": "Tomate-cereja", "quantidade": 1, "unidade": "bandeja", "secao": "Hortifrúti" }
+      {
+        "item": "Macarrão penne",
+        "quantidade": 400,
+        "unidade": "g",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Manjericão",
+        "quantidade": 1,
+        "unidade": "maço",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Queijo parmesão",
+        "quantidade": 80,
+        "unidade": "g",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Castanha-de-caju",
+        "quantidade": 50,
+        "unidade": "g",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 1,
+        "unidade": "dente",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Tomate-cereja",
+        "quantidade": 1,
+        "unidade": "bandeja",
+        "secao": "Hortifrúti"
+      }
     ],
     "preparo": [
       "Cozinhe o macarrão em água com sal até ficar al dente.",
@@ -139,11 +321,36 @@
     "porcoes": 4,
     "descricao": "Leve, quentinha e boa para a semana inteira.",
     "ingredientes": [
-      { "item": "Abóbora cabotiá", "quantidade": 1, "unidade": "kg", "secao": "Hortifrúti" },
-      { "item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Gengibre", "quantidade": 1, "unidade": "pedaço", "secao": "Hortifrúti" },
-      { "item": "Caldo de legumes", "quantidade": 1, "unidade": "l", "secao": "Mercearia" },
-      { "item": "Creme de leite", "quantidade": 1, "unidade": "caixa", "secao": "Laticínios" }
+      {
+        "item": "Abóbora cabotiá",
+        "quantidade": 1,
+        "unidade": "kg",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Gengibre",
+        "quantidade": 1,
+        "unidade": "pedaço",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Caldo de legumes",
+        "quantidade": 1,
+        "unidade": "l",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Creme de leite",
+        "quantidade": 1,
+        "unidade": "caixa",
+        "secao": "Laticínios"
+      }
     ],
     "preparo": [
       "Refogue a cebola e o gengibre ralado no azeite.",
@@ -160,12 +367,42 @@
     "porcoes": 4,
     "descricao": "Fresca, colorida e aguenta bem na marmita.",
     "ingredientes": [
-      { "item": "Grão-de-bico cozido", "quantidade": 2, "unidade": "latas", "secao": "Mercearia" },
-      { "item": "Pepino", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Tomate", "quantidade": 2, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Cebola roxa", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Salsinha", "quantidade": 1, "unidade": "maço", "secao": "Hortifrúti" },
-      { "item": "Limão", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" }
+      {
+        "item": "Grão-de-bico cozido",
+        "quantidade": 2,
+        "unidade": "latas",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Pepino",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Tomate",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cebola roxa",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Salsinha",
+        "quantidade": 1,
+        "unidade": "maço",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Limão",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      }
     ],
     "preparo": [
       "Escorra e lave o grão-de-bico.",
@@ -182,11 +419,36 @@
     "porcoes": 4,
     "descricao": "Usa o que sobrou de legumes na geladeira.",
     "ingredientes": [
-      { "item": "Ovos", "quantidade": 6, "unidade": "un", "secao": "Laticínios" },
-      { "item": "Abobrinha", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Cenoura", "quantidade": 1, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Espinafre", "quantidade": 1, "unidade": "maço", "secao": "Hortifrúti" },
-      { "item": "Queijo muçarela", "quantidade": 100, "unidade": "g", "secao": "Laticínios" }
+      {
+        "item": "Ovos",
+        "quantidade": 6,
+        "unidade": "un",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Abobrinha",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cenoura",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Espinafre",
+        "quantidade": 1,
+        "unidade": "maço",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Queijo muçarela",
+        "quantidade": 100,
+        "unidade": "g",
+        "secao": "Laticínios"
+      }
     ],
     "preparo": [
       "Rale a abobrinha e a cenoura e pique o espinafre.",
@@ -203,13 +465,51 @@
     "porcoes": 10,
     "descricao": "Para aproveitar as bananas bem maduras da fruteira.",
     "ingredientes": [
-      { "item": "Banana nanica", "quantidade": 4, "unidade": "un", "secao": "Hortifrúti" },
-      { "item": "Ovos", "quantidade": 3, "unidade": "un", "secao": "Laticínios" },
-      { "item": "Aveia em flocos", "quantidade": 2, "unidade": "xícaras", "secao": "Mercearia" },
-      { "item": "Açúcar mascavo", "quantidade": 0.5, "unidade": "xícara", "secao": "Mercearia" },
-      { "item": "Óleo", "quantidade": 0.5, "unidade": "xícara", "secao": "Mercearia", "lista": false },
-      { "item": "Canela em pó", "quantidade": 1, "unidade": "colher", "secao": "Mercearia", "lista": false },
-      { "item": "Fermento em pó", "quantidade": 1, "unidade": "colher", "secao": "Mercearia", "lista": false }
+      {
+        "item": "Banana nanica",
+        "quantidade": 4,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Ovos",
+        "quantidade": 3,
+        "unidade": "un",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Aveia em flocos",
+        "quantidade": 2,
+        "unidade": "xícaras",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Açúcar mascavo",
+        "quantidade": 0.5,
+        "unidade": "xícara",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Óleo",
+        "quantidade": 0.5,
+        "unidade": "xícara",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Canela em pó",
+        "quantidade": 1,
+        "unidade": "colher",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Fermento em pó",
+        "quantidade": 1,
+        "unidade": "colher",
+        "secao": "Mercearia",
+        "lista": false
+      }
     ],
     "preparo": [
       "Bata no liquidificador as bananas, os ovos, o óleo e o açúcar.",
@@ -217,5 +517,787 @@
       "Misture o fermento com uma colher, sem bater.",
       "Asse em forma untada a 180 °C por 35 a 40 minutos."
     ]
+  },
+  {
+    "id": "hamburguer-caseiro",
+    "nome": "Hambúrguer caseiro de freezer",
+    "categoria": "Lanche",
+    "tempo": 10,
+    "porcoes": 4,
+    "descricao": "Discos de carne crua prontos no freezer para o lanche da semana.",
+    "ingredientes": [
+      {
+        "item": "Acém moído",
+        "quantidade": 400,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Sal e pimenta",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Pão de hambúrguer",
+        "quantidade": 4,
+        "unidade": "un",
+        "secao": "Padaria"
+      },
+      {
+        "item": "Queijo muçarela fatiado",
+        "quantidade": 4,
+        "unidade": "fatias",
+        "secao": "Laticínios"
+      }
+    ],
+    "preparo": [
+      "Divida a carne em 4 porções e molde discos de cerca de 1,5 cm de espessura.",
+      "Congele crus, separados por papel-manteiga, em um saco bem fechado."
+    ],
+    "naHora": [
+      "Passe um disco para a geladeira na véspera.",
+      "Tempere e grelhe em frigideira quente até o centro chegar a 71 °C.",
+      "Monte no pão com queijo, se quiser."
+    ]
+  },
+  {
+    "id": "rap10-carne-crua",
+    "nome": "Rap10 com carne moída de freezer",
+    "categoria": "Lanche",
+    "tempo": 15,
+    "porcoes": 6,
+    "descricao": "A carne vai crua, prensada no disco, e cozinha direto do freezer na frigideira. Versão da nutricionista Alana Laureano.",
+    "ingredientes": [
+      {
+        "item": "Rap10",
+        "quantidade": 6,
+        "unidade": "discos",
+        "secao": "Padaria"
+      },
+      {
+        "item": "Patinho moído",
+        "quantidade": 300,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Sal e páprica",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Queijo muçarela",
+        "quantidade": 120,
+        "unidade": "g",
+        "secao": "Laticínios"
+      }
+    ],
+    "preparo": [
+      "Tempere a carne e espalhe cerca de 50 g sobre um lado de cada disco, em camada fina.",
+      "Pressione com as costas de uma colher para a carne aderir.",
+      "Separe os discos com plástico-filme, coloque em saco próprio para freezer e guarde deitados."
+    ],
+    "naHora": [
+      "Retire o plástico e coloque o disco ainda congelado em frigideira antiaderente, em fogo médio, com a carne para baixo.",
+      "Cozinhe até a carne atingir 71 °C.",
+      "Vire para dourar o Rap10. Se quiser, acrescente muçarela e dobre ao meio."
+    ]
+  },
+  {
+    "id": "pao-de-queijo-de-tapioca",
+    "nome": "Pão de queijo de tapioca",
+    "categoria": "Lanche",
+    "tempo": 15,
+    "porcoes": 6,
+    "descricao": "Vai direto do freezer para a air fryer.",
+    "ingredientes": [
+      {
+        "item": "Goma de tapioca hidratada",
+        "quantidade": 2.5,
+        "unidade": "xícaras",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Creme de leite",
+        "quantidade": 200,
+        "unidade": "ml",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Queijo muçarela",
+        "quantidade": 150,
+        "unidade": "g",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Queijo parmesão",
+        "quantidade": 50,
+        "unidade": "g",
+        "secao": "Laticínios"
+      }
+    ],
+    "preparo": [
+      "Misture tudo até formar uma massa homogênea e modele bolinhas pequenas.",
+      "Leve ao freezer em uma assadeira, com espaço entre elas.",
+      "Quando endurecerem, transfira para um saco bem fechado."
+    ],
+    "naHora": [
+      "Coloque as bolinhas ainda congeladas na air fryer a 200 °C por cerca de 10 minutos, até dourarem.",
+      "No forno médio preaquecido, conte cerca de 30 minutos."
+    ]
+  },
+  {
+    "id": "carne-de-panela",
+    "nome": "Carne de panela com batata e cenoura",
+    "categoria": "Prato principal",
+    "tempo": 50,
+    "porcoes": 3,
+    "descricao": "Na pressão, com a batata cozida no próprio caldo.",
+    "ingredientes": [
+      {
+        "item": "Acém em cubos",
+        "quantidade": 600,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Batata",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cenoura",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 0.5,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Extrato de tomate",
+        "quantidade": 1,
+        "unidade": "colher de sopa",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Água quente",
+        "quantidade": 1,
+        "unidade": "xícara",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Sal, pimenta e óleo",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Doure a carne na panela de pressão com um fio de óleo.",
+      "Junte a cebola, o alho e o extrato, refogue por um minuto e acrescente a água.",
+      "Cozinhe por 25 a 30 minutos depois que pegar pressão.",
+      "Quando a pressão sair, confira se a carne está macia.",
+      "Junte a batata e a cenoura em pedaços e cozinhe com a panela aberta por mais 10 a 15 minutos, até os legumes ficarem macios."
+    ],
+    "servir": "Arroz branco para aproveitar o caldo, e feijão."
+  },
+  {
+    "id": "bife-acebolado",
+    "nome": "Bife acebolado",
+    "categoria": "Prato principal",
+    "tempo": 20,
+    "porcoes": 3,
+    "descricao": "Rápido e na frigideira. Separe o bife das crianças antes da cebola, se preferirem sem.",
+    "ingredientes": [
+      {
+        "item": "Bife de alcatra ou contrafilé",
+        "quantidade": 450,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Sal, pimenta e óleo",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Tempere os 3 bifes, de cerca de 150 g cada.",
+      "Doure em frigideira bem quente, sem amontoar, até o ponto de que vocês gostam. Reserve em um prato.",
+      "Na mesma frigideira, coloque a cebola fatiada e 2 colheres de sopa de água.",
+      "Raspe o fundo com uma espátula e deixe a cebola amaciar. Sirva por cima dos bifes."
+    ],
+    "servir": "Arroz, feijão e salada de tomate."
+  },
+  {
+    "id": "frango-empanado-air-fryer",
+    "nome": "Filé de frango empanado na air fryer",
+    "categoria": "Prato principal",
+    "tempo": 25,
+    "porcoes": 3,
+    "descricao": "Crocante sem fritura, do jeito que as crianças gostam.",
+    "ingredientes": [
+      {
+        "item": "Filé de peito de frango",
+        "quantidade": 450,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Farinha de trigo",
+        "quantidade": 2,
+        "unidade": "colheres de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Ovos",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Farinha panko",
+        "quantidade": 0.75,
+        "unidade": "xícara",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Sal, páprica e óleo",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Tempere os 3 filés finos com sal e páprica.",
+      "Passe na farinha de trigo, no ovo batido e na panko, nessa ordem.",
+      "Disponha em uma única camada na air fryer e coloque um fio de óleo por cima.",
+      "Asse a 190 °C por 12 a 16 minutos, virando na metade, até o centro chegar a 74 °C."
+    ],
+    "servir": "Purê de batata e salada de repolho com limão."
+  },
+  {
+    "id": "frango-assado-mostarda-limao",
+    "nome": "Frango assado com mostarda, limão e batatas",
+    "categoria": "Prato principal",
+    "tempo": 45,
+    "porcoes": 3,
+    "descricao": "Tudo na mesma assadeira, com a batata dourando junto.",
+    "ingredientes": [
+      {
+        "item": "Sobrecoxa desossada",
+        "quantidade": 600,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Batata",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Mostarda",
+        "quantidade": 1,
+        "unidade": "colher de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Limão",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Azeite, sal e páprica",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Misture a mostarda, o suco de meio limão, o alho, 1 colher de sopa de azeite e os temperos.",
+      "Espalhe a mistura sobre o frango.",
+      "Corte as batatas em cubos pequenos e acomode tudo em uma assadeira, em uma única camada.",
+      "Asse em forno preaquecido a 220 °C por 30 a 40 minutos, até as batatas ficarem macias e o frango chegar a 74 °C no centro."
+    ],
+    "servir": "Uma salada verde completa o almoço."
+  },
+  {
+    "id": "banana-da-terra-frita",
+    "nome": "Banana-da-terra frita",
+    "categoria": "Acompanhamento",
+    "tempo": 15,
+    "porcoes": 3,
+    "descricao": "Em rodelas, feita na hora para não amolecer.",
+    "ingredientes": [
+      {
+        "item": "Banana-da-terra madura",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Óleo",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Descasque as bananas e corte em rodelas de cerca de 1 cm.",
+      "Frite em óleo quente, poucas de cada vez, até dourarem dos dois lados.",
+      "Escorra em papel-toalha e sirva em seguida."
+    ]
+  },
+  {
+    "id": "batata-palito-air-fryer",
+    "nome": "Batata em palitos na air fryer",
+    "categoria": "Acompanhamento",
+    "tempo": 30,
+    "porcoes": 3,
+    "descricao": "A batata frita da semana, com só um fio de óleo.",
+    "ingredientes": [
+      {
+        "item": "Batata",
+        "quantidade": 3,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Sal e óleo",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Corte as batatas em palitos e deixe de molho em água por 15 minutos.",
+      "Seque bem com um pano e misture com um fio de óleo e sal.",
+      "Asse na air fryer a 200 °C por cerca de 20 minutos, sacudindo o cesto na metade."
+    ]
+  },
+  {
+    "id": "pate-de-frango",
+    "nome": "Patê de frango",
+    "categoria": "Lanche",
+    "tempo": 30,
+    "porcoes": 8,
+    "descricao": "Fica pronto no começo da semana para o pão do lanche. Dura até 4 dias na geladeira, em pote fechado.",
+    "ingredientes": [
+      {
+        "item": "Peito de frango",
+        "quantidade": 300,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Cream cheese",
+        "quantidade": 150,
+        "unidade": "g",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Maionese",
+        "quantidade": 2,
+        "unidade": "colheres de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Cenoura",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cheiro-verde",
+        "quantidade": 1,
+        "unidade": "maço",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Sal",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Cozinhe o frango em água com sal por cerca de 20 minutos e deixe esfriar.",
+      "Desfie bem fininho ou bata rapidamente no processador.",
+      "Misture o cream cheese, a maionese, a cenoura ralada fina e o cheiro-verde picado.",
+      "Acerte o sal e guarde em pote fechado na geladeira."
+    ],
+    "servir": "No pão de forma ou no pão francês, com alface."
+  },
+  {
+    "id": "mini-pizza-caseira",
+    "nome": "Mini pizza caseira de freezer",
+    "categoria": "Lanche",
+    "tempo": 60,
+    "porcoes": 16,
+    "descricao": "Discos pré-assados e cobertos, que vão do freezer para a air fryer.",
+    "ingredientes": [
+      {
+        "item": "Farinha de trigo",
+        "quantidade": 500,
+        "unidade": "g",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Fermento biológico seco",
+        "quantidade": 10,
+        "unidade": "g",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Água morna",
+        "quantidade": 250,
+        "unidade": "ml",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Azeite",
+        "quantidade": 3,
+        "unidade": "colheres de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Sal e açúcar",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Molho de tomate",
+        "quantidade": 1,
+        "unidade": "caixa",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Queijo muçarela",
+        "quantidade": 300,
+        "unidade": "g",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Orégano",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Misture a farinha, o fermento, 1 colher de chá de sal e 1 de açúcar. Junte a água e o azeite e sove por 8 minutos.",
+      "Deixe a massa descansar coberta por 40 minutos, até dobrar de volume.",
+      "Abra e corte discos de cerca de 10 cm. Pré-asse a 200 °C por 8 minutos.",
+      "Espere esfriar, cubra com molho, muçarela e orégano.",
+      "Congele abertas em uma assadeira e depois guarde em saco bem fechado, separadas por papel-manteiga."
+    ],
+    "naHora": [
+      "Leve ainda congelada à air fryer a 180 °C por cerca de 8 minutos, até o queijo derreter.",
+      "No forno a 200 °C, conte de 12 a 15 minutos."
+    ]
+  },
+  {
+    "id": "macarrao-com-sardinha",
+    "nome": "Macarrão com sardinha",
+    "categoria": "Prato principal",
+    "tempo": 20,
+    "porcoes": 3,
+    "descricao": "O jantar rápido de sempre, com o que tem na despensa.",
+    "ingredientes": [
+      {
+        "item": "Macarrão espaguete",
+        "quantidade": 300,
+        "unidade": "g",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Sardinha em óleo",
+        "quantidade": 2,
+        "unidade": "latas",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Tomate",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cheiro-verde",
+        "quantidade": 1,
+        "unidade": "maço",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Sal e pimenta",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Cozinhe o macarrão em água com sal até ficar al dente.",
+      "Refogue a cebola e o alho em um pouco do óleo da sardinha.",
+      "Junte o tomate picado e cozinhe até desmanchar.",
+      "Acrescente a sardinha em pedaços, sem espinha central, e misture com cuidado.",
+      "Junte o macarrão escorrido e finalize com cheiro-verde."
+    ]
+  },
+  {
+    "id": "sanduiche-de-coracaozinho",
+    "nome": "Sanduíche de coraçãozinho",
+    "categoria": "Lanche",
+    "tempo": 25,
+    "porcoes": 3,
+    "descricao": "Coraçãozinho de frango na chapa, com maionese e queijo derretido.",
+    "ingredientes": [
+      {
+        "item": "Coração de frango",
+        "quantidade": 500,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Pão francês",
+        "quantidade": 6,
+        "unidade": "un",
+        "secao": "Padaria"
+      },
+      {
+        "item": "Queijo muçarela fatiado",
+        "quantidade": 6,
+        "unidade": "fatias",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Maionese",
+        "quantidade": 3,
+        "unidade": "colheres de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Limão",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Sal",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Limpe os corações e tempere com alho amassado, sal e suco de limão.",
+      "Doure em frigideira bem quente, com um fio de óleo, por cerca de 15 minutos, mexendo de vez em quando.",
+      "Abra os pães, passe maionese e coloque o queijo.",
+      "Recheie com os corações quentes para o queijo derreter. Se quiser, aqueça na frigideira."
+    ]
+  },
+  {
+    "id": "cabotia-assada",
+    "nome": "Cabotiá assada",
+    "categoria": "Acompanhamento",
+    "tempo": 40,
+    "porcoes": 3,
+    "descricao": "Em cubos com casca, doce e douradinha.",
+    "ingredientes": [
+      {
+        "item": "Abóbora cabotiá",
+        "quantidade": 800,
+        "unidade": "g",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alecrim",
+        "quantidade": 1,
+        "unidade": "maço",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Azeite e sal",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Corte a abóbora em cubos médios, mantendo a casca, e tire as sementes.",
+      "Misture com azeite, sal e folhas de alecrim.",
+      "Espalhe em uma assadeira, em uma única camada.",
+      "Asse a 200 °C por 30 a 35 minutos, virando na metade, até dourar."
+    ]
+  },
+  {
+    "id": "couve-flor-gratinada",
+    "nome": "Couve-flor gratinada",
+    "categoria": "Acompanhamento",
+    "tempo": 35,
+    "porcoes": 4,
+    "descricao": "Com molho branco e queijo por cima.",
+    "ingredientes": [
+      {
+        "item": "Couve-flor",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Leite",
+        "quantidade": 400,
+        "unidade": "ml",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Manteiga",
+        "quantidade": 2,
+        "unidade": "colheres de sopa",
+        "secao": "Laticínios",
+        "lista": false
+      },
+      {
+        "item": "Farinha de trigo",
+        "quantidade": 2,
+        "unidade": "colheres de sopa",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Queijo muçarela",
+        "quantidade": 100,
+        "unidade": "g",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Queijo parmesão",
+        "quantidade": 30,
+        "unidade": "g",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Sal e noz-moscada",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Separe a couve-flor em floretes e cozinhe em água com sal por 5 minutos. Escorra.",
+      "Derreta a manteiga, junte a farinha e mexa por 1 minuto.",
+      "Acrescente o leite aos poucos, mexendo até engrossar. Tempere com sal e noz-moscada.",
+      "Coloque a couve-flor em um refratário, cubra com o molho e os queijos.",
+      "Gratine a 220 °C por cerca de 15 minutos."
+    ]
+  },
+  {
+    "id": "peixe-grelhado",
+    "nome": "Peixe grelhado com limão",
+    "categoria": "Prato principal",
+    "tempo": 20,
+    "porcoes": 3,
+    "descricao": "Filé de tilápia na frigideira, pronto em minutos.",
+    "ingredientes": [
+      {
+        "item": "Filé de tilápia",
+        "quantidade": 450,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Limão",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Sal, pimenta e azeite",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Tempere os filés com limão, alho amassado, sal e pimenta por 15 minutos.",
+      "Aqueça bem uma frigideira antiaderente com um fio de azeite.",
+      "Grelhe por 3 a 4 minutos de cada lado, sem mexer até soltar sozinho."
+    ],
+    "servir": "Arroz, cabotiá assada ou couve-flor gratinada."
   }
 ]

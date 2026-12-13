@@ -44,6 +44,7 @@ h1, h2, h3 {
   line-height: 1.15;
   margin: 0;
   letter-spacing: -0.01em;
+  font-variant-numeric: lining-nums;
 }
 h1 { font-size: clamp(2rem, 4.5vw, 2.75rem); }
 h2 { font-size: 1.5rem; }
@@ -195,9 +196,24 @@ a.prato:hover { background: var(--nevoa); }
 .dia-hoje { background: linear-gradient(90deg, var(--manteiga), rgba(248, 233, 168, 0.25)); }
 .dia-hoje:first-child { border-radius: var(--raio-m) var(--raio-m) 0 0; }
 .dia-hoje:last-child { border-radius: 0 0 var(--raio-m) var(--raio-m); }
-.dia-hoje .dia-nome::after { content: " (hoje)"; font-family: var(--sans); font-size: 0.85rem; color: var(--tinta-suave); }
 .dia-refeicao { display: grid; gap: 0.35rem; }
 .dia-refeicao > span { font-size: 0.85rem; color: var(--tinta-suave); }
+
+.semanas { margin-bottom: 1rem; }
+.dia-data { display: block; font-family: var(--sans); font-size: 0.85rem; color: var(--tinta-suave); margin-top: 0.15rem; }
+.dia-hoje .dia-nome::after { content: none; }
+.dia-opcional { background: repeating-linear-gradient(135deg, transparent 0 10px, rgba(210, 218, 246, 0.45) 10px 20px); border-radius: 0 0 var(--raio-m) var(--raio-m); }
+.dia { grid-template-columns: 9rem minmax(0, 1.5fr) minmax(0, 1fr); }
+.hoje-nota { margin-top: 1rem; color: var(--tinta-suave); }
+.congelar { margin-top: 1.5rem; padding: 1.5rem; border-radius: var(--raio-m); background: var(--nevoa); }
+.congelar h3 { font-size: 1.25rem; }
+.congelar .sub { color: var(--tinta-suave); margin: 0.25rem 0 0.9rem; }
+.congelar .prato { background: var(--branco); }
+.na-hora { margin-top: 2rem; }
+.servir { margin-top: 1.5rem; padding: 1rem 1.25rem; background: var(--manteiga); border-radius: var(--raio-p); max-width: 38rem; }
+.lista-opcional { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px dashed var(--nevoa); }
+.lista-opcional > h2 { font-size: 1.25rem; margin-bottom: 1rem; }
+#lista-semana-nome { display: block; color: var(--tinta); font-weight: 600; margin-top: 0.2rem; }
 
 /* Receitas */
 
@@ -251,7 +267,7 @@ a.prato:hover { background: var(--nevoa); }
   border-bottom: 1px solid var(--linha);
 }
 .indice a:hover { background: var(--branco); }
-.indice-nome { font-family: var(--serifa); font-size: 1.25rem; }
+.indice-nome { font-family: var(--serifa); font-size: 1.25rem; font-variant-numeric: lining-nums; }
 .indice-tempo { color: var(--tinta-suave); font-variant-numeric: tabular-nums; align-self: center; grid-row: span 2; }
 .indice-desc { color: var(--tinta-suave); font-size: 0.95rem; }
 
@@ -440,8 +456,7 @@ td:last-child, th:last-child { text-align: right; }
 @media (max-width: 820px) {
   .receita-corpo, .listas, .gastos-colunas { grid-template-columns: 1fr; }
   .ingredientes { position: static; }
-  .dia { grid-template-columns: 1fr 1fr; padding: 1rem 1.1rem; }
-  .dia-nome { grid-column: 1 / -1; }
+  .dia { grid-template-columns: 1fr; padding: 1rem 1.1rem; }
 }
 
 @media (max-width: 520px) {

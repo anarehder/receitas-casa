@@ -45,33 +45,85 @@ function pratoPrincipal(dia) {
   return null;
 }
 
-function renderCardapio() {
-  const { cardapio } = estado;
+function hojeISO() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function semanas() {
+  const c = estado.cardapio;
+  return c.semanas || [{ nome: c.semana, dias: c.dias, congelar: c.congelar || [] }];
+}
+
+/* A semana aberta por padrão é a primeira que ainda não terminou. */
+function semanaPadrao() {
+  const hoje = hojeISO();
+  const lista = semanas();
+  const i = lista.findIndex((s) => s.dias.some((d) => !d.data || d.data >= hoje));
+  return i === -1 ? lista.length - 1 : i;
+}
+
+function renderSeletores() {
+  const lista = semanas();
+  const html = lista.length < 2 ? "" : lista.map((s, i) =>
+    `<button type="button" class="chip" data-semana="${i}" aria-pressed="${i === estado.semana}">${esc(s.nome)}</button>`).join("");
+  document.querySelectorAll(".semanas").forEach((el) => { el.innerHTML = html; el.hidden = !html; });
+}
+
+function refeicoes(d) {
+  const linhas = [];
+  if (d.almoco?.length || d.nota_almoco) linhas.push(["Almoço", pratos(d.almoco, d.nota_almoco)]);
+  if (d.jantar?.length || d.nota_jantar) linhas.push(["Jantar", pratos(d.jantar, d.nota_jantar)]);
+  return linhas;
+}
+
+function renderHoje() {
+  const hoje = hojeISO();
+  const todos = semanas().flatMap((s) => s.dias);
   const hojeNome = DIAS[new Date().getDay()];
-  const hoje = cardapio.dias.find((d) => d.dia === hojeNome);
-
-  $("#semana-nome").textContent = cardapio.semana || "";
-  $("#hoje-dia").textContent = "Cardápio de hoje";
-
-  if (hoje) {
-    const principal = pratoPrincipal(hoje);
-    $("#titulo-hoje").textContent = principal
-      ? `${hojeNome} tem ${principal.nome.charAt(0).toLowerCase()}${principal.nome.slice(1)}`
-      : `${hojeNome} sem prato definido`;
-    $("#hoje-refeicoes").innerHTML = `
-      <div class="refeicao"><span class="refeicao-nome">Almoço</span>${pratos(hoje.almoco, hoje.nota_almoco)}</div>
-      <div class="refeicao"><span class="refeicao-nome">Jantar</span>${pratos(hoje.jantar, hoje.nota_jantar)}</div>`;
-  } else {
-    $("#titulo-hoje").textContent = "Nada planejado para hoje";
-    $("#hoje-refeicoes").innerHTML = `<p>Preencha o dia em <code>data/cardapio.json</code> para ele aparecer aqui.</p>`;
+  let dia = todos.find((d) => d.data ? d.data === hoje : d.dia === hojeNome);
+  let rotulo = "Cardápio de hoje";
+  if (!dia) {
+    dia = todos.find((d) => d.data && d.data > hoje && !d.opcional);
+    rotulo = "Próximo almoço planejado";
   }
+  $("#hoje-dia").textContent = rotulo;
+  if (!dia) {
+    $("#titulo-hoje").textContent = "Nada planejado por enquanto";
+    $("#hoje-refeicoes").innerHTML = `<p>Monte a próxima semana em <code>data/cardapio.json</code> para ela aparecer aqui.</p>`;
+    return;
+  }
+  const principal = pratoPrincipal(dia);
+  const quando = rotulo === "Cardápio de hoje" ? "Hoje" : dia.dia;
+  $("#titulo-hoje").textContent = principal
+    ? `${quando} tem ${principal.nome.charAt(0).toLowerCase()}${principal.nome.slice(1)}`
+    : `${quando} sem prato definido`;
+  $("#hoje-refeicoes").innerHTML = refeicoes(dia)
+    .map(([nome, html]) => `<div class="refeicao"><span class="refeicao-nome">${nome}</span>${html}</div>`).join("")
+    + (dia.opcional && dia.nota ? `<p class="hoje-nota">${esc(dia.nota)}</p>` : "");
+}
 
-  $("#semana").innerHTML = cardapio.dias.map((d) => `
-    <li class="dia${d.dia === hojeNome ? " dia-hoje" : ""}">
-      <span class="dia-nome">${esc(d.dia)}</span>
-      <div class="dia-refeicao"><span>Almoço</span>${pratos(d.almoco, d.nota_almoco)}</div>
-      <div class="dia-refeicao"><span>Jantar</span>${pratos(d.jantar, d.nota_jantar)}</div>
+function dataDia(iso) {
+  if (!iso) return "";
+  const [, mes, dia] = iso.split("-");
+  return `${+dia} ${MESES[+mes - 1]}`;
+}
+
+function renderCardapio() {
+  const semana = semanas()[estado.semana];
+  const hoje = hojeISO();
+  renderHoje();
+  $("#semana-nome").textContent = semanas().length > 1 ? "" : semana.nome || "";
+
+  $("#semana").innerHTML = semana.dias.map((d) => `
+    <li class="dia${d.data === hoje ? " dia-hoje" : ""}${d.opcional ? " dia-opcional" : ""}">
+      <span class="dia-nome">${esc(d.dia)}<span class="dia-data">${esc(d.opcional ? (d.nota || "Opcional") : dataDia(d.data))}</span></span>
+      ${refeicoes(d).map(([nome, html]) => `<div class="dia-refeicao"><span>${nome}</span>${html}</div>`).join("")}
     </li>`).join("");
+
+  const congelar = semana.congelar || [];
+  $("#congelar").hidden = !congelar.length;
+  $("#congelar-pratos").innerHTML = pratos(congelar);
 }
 
 /* ---------- Receitas ---------- */
@@ -105,13 +157,14 @@ function renderIndice() {
   $("#sem-resultado").hidden = lista.length > 0;
 }
 
-const PLURAIS = { dente: "dentes", caixa: "caixas", "xícara": "xícaras", colher: "colheres", lata: "latas", "maço": "maços", vidro: "vidros", pacote: "pacotes", bandeja: "bandejas", "pedaço": "pedaços" };
+const PLURAIS = { "colher de sopa": "colheres de sopa", fatia: "fatias", disco: "discos", dente: "dentes", caixa: "caixas", "xícara": "xícaras", colher: "colheres", lata: "latas", "maço": "maços", vidro: "vidros", pacote: "pacotes", bandeja: "bandejas", "pedaço": "pedaços" };
 const SINGULARES = Object.fromEntries(Object.entries(PLURAIS).map(([s, p]) => [p, s]));
 const singular = (u) => SINGULARES[u] || u || "";
 
-function formatarQtd(qtd, unidade) {
+function formatarQtd(qtd, unidade, arredondar) {
   if (qtd == null) return unidade || "";
   unidade = singular(unidade);
+  if (arredondar && unidade === "un") qtd = Math.ceil(qtd);
   if (qtd > 1 && PLURAIS[unidade]) unidade = PLURAIS[unidade];
   if (unidade === "g" && qtd >= 1000) return `${num.format(qtd / 1000)} kg`;
   if (unidade === "ml" && qtd >= 1000) return `${num.format(qtd / 1000)} l`;
@@ -146,20 +199,20 @@ function renderReceita(id) {
       <section class="preparo" aria-labelledby="prep-titulo">
         <h2 id="prep-titulo">Modo de preparo</h2>
         <ol>${r.preparo.map((p) => `<li><span>${esc(p)}</span></li>`).join("")}</ol>
+        ${r.naHora ? `<h2 class="na-hora">Na hora do lanche</h2>
+        <ol>${r.naHora.map((p) => `<li><span>${esc(p)}</span></li>`).join("")}</ol>` : ""}
+        ${r.servir ? `<p class="servir"><strong>Para servir:</strong> ${esc(r.servir)}</p>` : ""}
       </section>
     </div>`;
 }
 
 /* ---------- Lista de compras ---------- */
 
-/* Cada receita do cardápio entra uma vez na lista, mesmo que se repita na semana
-   (feijão e arroz costumam ser feitos de uma vez e durar vários dias). */
-function montarListaCardapio() {
-  const ids = new Set();
-  for (const d of estado.cardapio.dias) [...(d.almoco || []), ...(d.jantar || [])].forEach((id) => ids.add(id));
-
+/* Cada vez que um prato aparece na semana, os ingredientes entram de novo na lista.
+   Receitas marcadas com "porSemana" (arroz e feijão, feitos em uma leva só) entram uma vez. */
+function agrupar(ocorrencias) {
   const itens = new Map();
-  for (const id of ids) {
+  for (const id of ocorrencias) {
     const r = estado.porId.get(id);
     if (!r) continue;
     for (const ing of r.ingredientes) {
@@ -167,11 +220,10 @@ function montarListaCardapio() {
       const chave = `${semAcento(ing.item)}|${singular(ing.unidade)}`;
       const atual = itens.get(chave) || { item: ing.item, unidade: ing.unidade, quantidade: 0, secao: ing.secao || "Outros", usos: [] };
       if (typeof ing.quantidade === "number") atual.quantidade += ing.quantidade;
-      atual.usos.push(r.nome);
+      if (!atual.usos.includes(r.nome)) atual.usos.push(r.nome);
       itens.set(chave, atual);
     }
   }
-
   const porSecao = new Map();
   for (const i of itens.values()) {
     if (!porSecao.has(i.secao)) porSecao.set(i.secao, []);
@@ -183,18 +235,41 @@ function montarListaCardapio() {
     .map(([secao, lista]) => ({ secao, itens: lista.sort((a, b) => a.item.localeCompare(b.item, "pt-BR")) }));
 }
 
-function renderLista() {
-  const secoes = montarListaCardapio();
-  estado.secoesLista = secoes;
+function montarListaCardapio() {
+  const semana = semanas()[estado.semana];
+  const fixos = [], opcionais = [], umaVez = new Set();
+  const adicionar = (destino, id) => {
+    const r = estado.porId.get(id);
+    if (r?.porSemana) { if (umaVez.has(id)) return; umaVez.add(id); }
+    destino.push(id);
+  };
+  for (const d of semana.dias) {
+    const ids = [...(d.almoco || []), ...(d.jantar || [])];
+    ids.forEach((id) => adicionar(d.opcional ? opcionais : fixos, id));
+  }
+  (semana.congelar || []).forEach((id) => adicionar(fixos, id));
+  return { fixos: agrupar(fixos), opcionais: agrupar(opcionais), nomeOpcional: semana.dias.find((d) => d.opcional)?.dia };
+}
 
-  $("#lista-cardapio").innerHTML = secoes.map((s) => `
+function htmlSecoes(secoes) {
+  return secoes.map((s) => `
     <div class="secao">
       <h3>${esc(s.secao)}</h3>
       <ul class="itens">${s.itens.map((i) => `
         <li><span>${esc(i.item)}<span class="usos">${esc(i.usos.join(", "))}</span></span>
-        <span class="qtd">${esc(formatarQtd(i.quantidade || null, i.unidade))}</span></li>`).join("")}
+        <span class="qtd">${esc(formatarQtd(i.quantidade || null, i.unidade, true))}</span></li>`).join("")}
       </ul>
     </div>`).join("");
+}
+
+function renderLista() {
+  const lista = montarListaCardapio();
+  estado.listaSemana = lista;
+  $("#lista-semana-nome").textContent = semanas()[estado.semana].nome || "";
+  $("#lista-cardapio").innerHTML = htmlSecoes(lista.fixos);
+  $("#lista-opcional").hidden = !lista.opcionais.length;
+  $("#lista-opcional-titulo").textContent = `Se for cozinhar no ${(lista.nomeOpcional || "fim de semana").toLowerCase()}`;
+  $("#lista-opcional-itens").innerHTML = htmlSecoes(lista.opcionais);
 
   const linha = (i) => `<li><span>${esc(i.item)}</span><span class="qtd">${esc(i.quantidade || "")}</span></li>`;
   $("#lista-lanches").innerHTML = (estado.lista.lanches || []).map(linha).join("");
@@ -203,13 +278,11 @@ function renderLista() {
 }
 
 function textoDaLista() {
-  const linhas = ["Lista de compras"];
-  if (estado.cardapio.semana) linhas.push(estado.cardapio.semana);
-  linhas.push("", "DO CARDÁPIO DA SEMANA");
-  for (const s of estado.secoesLista) {
-    linhas.push("", s.secao);
-    for (const i of s.itens) linhas.push(`- ${i.item} (${formatarQtd(i.quantidade || null, i.unidade)})`);
-  }
+  const { fixos, opcionais } = estado.listaSemana;
+  const linhas = ["Lista de compras", semanas()[estado.semana].nome || "", "", "DO CARDÁPIO DA SEMANA"];
+  const secoes = (lista) => { for (const s of lista) { linhas.push("", s.secao); for (const i of s.itens) linhas.push(`- ${i.item} (${formatarQtd(i.quantidade || null, i.unidade, true)})`); } };
+  secoes(fixos);
+  if (opcionais.length) { linhas.push("", "SE FOR COZINHAR NO FIM DE SEMANA"); secoes(opcionais); }
   linhas.push("", "LANCHES DE SEMPRE");
   for (const i of estado.lista.lanches || []) linhas.push(`- ${i.item}${i.quantidade ? ` (${i.quantidade})` : ""}`);
   if ((estado.lista.extras || []).length) {
@@ -432,6 +505,14 @@ function ligarEventos() {
     renderIndice();
   });
   $("#copiar").addEventListener("click", copiarLista);
+  document.querySelectorAll(".semanas").forEach((el) => el.addEventListener("click", (e) => {
+    const chip = e.target.closest("[data-semana]");
+    if (!chip) return;
+    estado.semana = +chip.dataset.semana;
+    renderSeletores();
+    renderCardapio();
+    renderLista();
+  }));
   $("#alternar-tabela").addEventListener("click", (e) => {
     const aberta = e.currentTarget.getAttribute("aria-expanded") === "true";
     e.currentTarget.setAttribute("aria-expanded", String(!aberta));
@@ -458,6 +539,8 @@ async function iniciar() {
     estado.cardapio = cardapio;
     estado.lista = lista;
     estado.compras = compras;
+    estado.semana = semanaPadrao();
+    renderSeletores();
 
     renderCardapio();
     renderCategorias();

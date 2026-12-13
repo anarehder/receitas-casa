@@ -1,12 +1,144 @@
 {
-  "semana": "Semana de 14 a 20 de dezembro",
-  "dias": [
-    { "dia": "Segunda", "almoco": ["arroz-soltinho", "feijao-caseiro", "frango-assado-com-batatas"], "jantar": ["sopa-de-abobora"] },
-    { "dia": "Terça", "almoco": ["arroz-soltinho", "feijao-caseiro", "salada-de-grao-de-bico"], "jantar": ["macarrao-ao-pesto"] },
-    { "dia": "Quarta", "almoco": ["arroz-soltinho", "strogonoff-de-frango"], "jantar": ["omelete-de-forno"] },
-    { "dia": "Quinta", "almoco": ["arroz-soltinho", "feijao-caseiro", "escondidinho-de-carne"], "jantar": ["sopa-de-abobora"] },
-    { "dia": "Sexta", "almoco": ["salada-de-grao-de-bico", "omelete-de-forno"], "jantar": [], "nota_jantar": "Pizza fora" },
-    { "dia": "Sábado", "almoco": ["arroz-soltinho", "feijao-caseiro", "frango-assado-com-batatas"], "jantar": [], "nota_jantar": "Sobras da semana" },
-    { "dia": "Domingo", "almoco": ["arroz-soltinho", "strogonoff-de-frango"], "jantar": ["bolo-de-banana"] }
+  "semanas": [
+    {
+      "nome": "Semana de 14 a 20 de dezembro",
+      "inicio": "2026-12-14",
+      "dias": [
+        {
+          "dia": "Segunda",
+          "data": "2026-12-14",
+          "almoco": [
+            "arroz-soltinho",
+            "feijao-caseiro",
+            "carne-de-panela"
+          ],
+          "nota_jantar": "Resto do almoço"
+        },
+        {
+          "dia": "Terça",
+          "data": "2026-12-15",
+          "almoco": [
+            "arroz-soltinho",
+            "feijao-caseiro",
+            "bife-acebolado",
+            "banana-da-terra-frita"
+          ],
+          "jantar": [
+            "macarrao-com-sardinha"
+          ]
+        },
+        {
+          "dia": "Quarta",
+          "data": "2026-12-16",
+          "almoco": [
+            "arroz-soltinho",
+            "feijao-caseiro",
+            "frango-empanado-air-fryer",
+            "batata-palito-air-fryer"
+          ],
+          "jantar": [
+            "sanduiche-de-coracaozinho"
+          ]
+        },
+        {
+          "dia": "Quinta",
+          "data": "2026-12-17",
+          "almoco": [
+            "arroz-soltinho",
+            "feijao-caseiro",
+            "frango-assado-mostarda-limao",
+            "couve-flor-gratinada"
+          ],
+          "nota_jantar": "Resto do almoço"
+        },
+        {
+          "dia": "Fim de semana",
+          "data": "2026-12-19",
+          "almoco": [
+            "arroz-soltinho",
+            "peixe-grelhado",
+            "cabotia-assada"
+          ],
+          "opcional": true,
+          "nota": "Se não formos comer fora"
+        }
+      ],
+      "congelar": [
+        "pate-de-frango",
+        "hamburguer-caseiro",
+        "rap10-carne-crua",
+        "pao-de-queijo-de-tapioca"
+      ]
+    },
+    {
+      "nome": "Semana de 21 a 27 de dezembro",
+      "inicio": "2026-12-21",
+      "dias": [
+        {
+          "dia": "Segunda",
+          "data": "2026-12-21",
+          "almoco": [
+            "arroz-soltinho",
+            "feijao-caseiro",
+            "frango-assado-mostarda-limao",
+            "cabotia-assada"
+          ],
+          "nota_jantar": "Resto do almoço"
+        },
+        {
+          "dia": "Terça",
+          "data": "2026-12-22",
+          "almoco": [
+            "arroz-soltinho",
+            "feijao-caseiro",
+            "carne-de-panela"
+          ],
+          "jantar": [
+            "sanduiche-de-coracaozinho"
+          ]
+        },
+        {
+          "dia": "Quarta",
+          "data": "2026-12-23",
+          "almoco": [
+            "arroz-soltinho",
+            "feijao-caseiro",
+            "frango-empanado-air-fryer",
+            "banana-da-terra-frita"
+          ],
+          "jantar": [
+            "macarrao-com-sardinha"
+          ]
+        },
+        {
+          "dia": "Quinta",
+          "data": "2026-12-24",
+          "almoco": [
+            "arroz-soltinho",
+            "feijao-caseiro",
+            "bife-acebolado",
+            "batata-palito-air-fryer",
+            "couve-flor-gratinada"
+          ],
+          "nota_jantar": "Resto do almoço"
+        },
+        {
+          "dia": "Fim de semana",
+          "data": "2026-12-26",
+          "almoco": [
+            "arroz-soltinho",
+            "peixe-grelhado",
+            "batata-palito-air-fryer"
+          ],
+          "opcional": true,
+          "nota": "Se não formos comer fora"
+        }
+      ],
+      "congelar": [
+        "mini-pizza-caseira",
+        "hamburguer-caseiro",
+        "rap10-carne-crua"
+      ]
+    }
   ]
 }

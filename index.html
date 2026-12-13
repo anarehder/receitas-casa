@@ -48,7 +48,13 @@
           <h2>A semana</h2>
           <p class="sub" id="semana-nome"></p>
         </div>
+        <div class="semanas categorias" role="group" aria-label="Escolher a semana"></div>
         <ol class="semana" id="semana"></ol>
+        <div class="congelar" id="congelar" hidden>
+          <h3>Para deixar pronto</h3>
+          <p class="sub">Lanches para preparar no começo da semana.</p>
+          <div id="congelar-pratos"></div>
+        </div>
       </div>
     </section>
 
@@ -83,17 +89,22 @@
         <div class="cabeca cabeca-lista">
           <div>
             <h1 id="titulo-lista">Lista de compras</h1>
-            <p class="sub">Montada a partir do cardápio da semana, mais os lanches de sempre.</p>
+            <p class="sub">Montada a partir do cardápio, mais os lanches de sempre. <span id="lista-semana-nome"></span></p>
           </div>
           <button class="botao" id="copiar" type="button">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
             Copiar lista
           </button>
         </div>
+        <div class="semanas categorias" role="group" aria-label="Escolher a semana"></div>
         <div class="listas">
           <div class="lista-bloco">
             <h2>Do cardápio da semana</h2>
             <div id="lista-cardapio"></div>
+            <div class="lista-opcional" id="lista-opcional" hidden>
+              <h2 id="lista-opcional-titulo">Se for cozinhar no fim de semana</h2>
+              <div id="lista-opcional-itens"></div>
+            </div>
           </div>
           <div class="lista-bloco lista-lanches">
             <h2>Lanches de sempre</h2>
