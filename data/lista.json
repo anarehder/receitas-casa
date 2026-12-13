@@ -13,16 +13,8 @@
       "quantidade": "6 un"
     },
     {
-      "item": "Iogurte natural",
-      "quantidade": "4 potes"
-    },
-    {
       "item": "Queijo minas",
       "quantidade": "1 peça"
-    },
-    {
-      "item": "Peito de peru",
-      "quantidade": "200 g"
     },
     {
       "item": "Leite",
@@ -33,16 +25,28 @@
       "quantidade": "1 pacote"
     },
     {
-      "item": "Granola",
-      "quantidade": "1 pacote"
-    },
-    {
-      "item": "Biscoito de arroz",
+      "item": "Bisnaguinha",
       "quantidade": "2 pacotes"
     },
     {
-      "item": "Castanhas",
-      "quantidade": "1 pacote"
+      "item": "Requeijão",
+      "quantidade": "1 pote"
+    },
+    {
+      "item": "Limão (para suco)",
+      "quantidade": "1 kg"
+    },
+    {
+      "item": "Laranja (para suco)",
+      "quantidade": "2 kg"
+    },
+    {
+      "item": "Ketchup",
+      "quantidade": "1 frasco"
+    },
+    {
+      "item": "Maionese",
+      "quantidade": "1 pote"
     }
   ],
   "extras": [
