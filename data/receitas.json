@@ -1564,5 +1564,66 @@
       "Cubra com o parmesão e leve ao forno a 200 °C por 30 minutos, até gratinar. Espere 10 minutos antes de cortar."
     ],
     "servir": "Uma salada verde. Dá para montar na véspera e guardar na geladeira."
+  },
+  {
+    "id": "carne-moida-com-batata",
+    "nome": "Carne moída com batata",
+    "categoria": "Prato principal",
+    "tempo": 30,
+    "porcoes": 3,
+    "descricao": "Carne moída refogada com batata em cubos, molhadinha para o arroz.",
+    "ingredientes": [
+      {
+        "item": "Carne moída",
+        "quantidade": 500,
+        "unidade": "g",
+        "secao": "Açougue"
+      },
+      {
+        "item": "Batata",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cebola",
+        "quantidade": 1,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Alho",
+        "quantidade": 2,
+        "unidade": "dentes",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Tomate",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Cheiro-verde",
+        "quantidade": 1,
+        "unidade": "maço",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Sal, pimenta e óleo",
+        "quantidade": null,
+        "unidade": "a gosto",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Refogue a cebola e o alho em um fio de óleo.",
+      "Junte a carne moída e deixe dourar bem, soltando com a colher.",
+      "Acrescente o tomate picado e a batata em cubos pequenos, tempere com sal e pimenta.",
+      "Junte meia xícara de água, tampe e cozinhe em fogo baixo por 15 minutos, até a batata ficar macia.",
+      "Finalize com cheiro-verde."
+    ],
+    "servir": "Arroz, feijão e salada de tomate."
   }
 ]
