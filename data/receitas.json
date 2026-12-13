@@ -26,12 +26,6 @@
         "secao": "Hortifrúti"
       },
       {
-        "item": "Champignon",
-        "quantidade": 1,
-        "unidade": "vidro",
-        "secao": "Mercearia"
-      },
-      {
         "item": "Molho de tomate",
         "quantidade": 1,
         "unidade": "caixa",
@@ -68,7 +62,7 @@
       "Corte o frango em cubos e tempere com sal e pimenta.",
       "Doure o frango em uma panela com um fio de azeite. Reserve.",
       "Na mesma panela, refogue a cebola e o alho até ficarem macios.",
-      "Volte o frango, junte o molho de tomate, a mostarda e o champignon. Cozinhe por 10 minutos.",
+      "Volte o frango, junte o molho de tomate e a mostarda. Cozinhe por 10 minutos.",
       "Desligue o fogo e misture o creme de leite. Sirva com arroz e batata palha."
     ]
   },
@@ -1423,7 +1417,7 @@
     "categoria": "Prato principal",
     "tempo": 30,
     "porcoes": 3,
-    "descricao": "A versão de carne, com champignon e batata palha.",
+    "descricao": "A versão de carne, com batata palha.",
     "ingredientes": [
       {
         "item": "Alcatra em tiras",
@@ -1442,12 +1436,6 @@
         "quantidade": 2,
         "unidade": "dentes",
         "secao": "Hortifrúti"
-      },
-      {
-        "item": "Champignon",
-        "quantidade": 1,
-        "unidade": "vidro",
-        "secao": "Mercearia"
       },
       {
         "item": "Molho de tomate",
@@ -1485,7 +1473,7 @@
     "preparo": [
       "Tempere a carne com sal e pimenta.",
       "Doure em frigideira bem quente, em partes, para não soltar água. Reserve.",
-      "Refogue a cebola e o alho, volte a carne e junte o molho de tomate, o champignon, o ketchup e a mostarda.",
+      "Refogue a cebola e o alho, volte a carne e junte o molho de tomate, o ketchup e a mostarda.",
       "Cozinhe por 5 minutos, desligue o fogo e misture o creme de leite."
     ],
     "servir": "Arroz e batata palha."
