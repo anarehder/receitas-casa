@@ -527,7 +527,7 @@
     "descricao": "Discos de carne crua prontos no freezer para o lanche da semana.",
     "ingredientes": [
       {
-        "item": "Acém moído",
+        "item": "Carne moída",
         "quantidade": 400,
         "unidade": "g",
         "secao": "Açougue"
@@ -577,7 +577,7 @@
         "secao": "Padaria"
       },
       {
-        "item": "Patinho moído",
+        "item": "Carne moída",
         "quantidade": 300,
         "unidade": "g",
         "secao": "Açougue"
