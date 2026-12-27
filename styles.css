@@ -291,6 +291,9 @@ a.prato:hover { background: var(--nevoa); }
 .receita-topo .sub { font-size: 1.125rem; color: var(--tinta-suave); }
 .receita-meta { display: flex; gap: 0.5rem; margin-top: 1.25rem; flex-wrap: wrap; }
 
+.receita-foto { display: block; width: 100%; max-width: 44rem; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--raio-g); margin-bottom: 2rem; }
+.fonte { margin-top: 1.5rem; color: var(--tinta-suave); }
+
 .receita-corpo {
   display: grid;
   grid-template-columns: minmax(16rem, 22rem) 1fr;

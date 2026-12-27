@@ -1625,5 +1625,67 @@
       "Finalize com cheiro-verde."
     ],
     "servir": "Arroz, feijão e salada de tomate."
+  },
+  {
+    "id": "bolinho-de-banana-com-aveia",
+    "nome": "Bolinho de banana com aveia",
+    "categoria": "Lanche",
+    "tempo": 20,
+    "porcoes": 8,
+    "descricao": "Sem açúcar nem farinha, com rodelas de banana por cima.",
+    "foto": "assets/fotos/bolinho-de-banana-com-aveia.jpg",
+    "ingredientes": [
+      {
+        "item": "Banana nanica",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Hortifrúti"
+      },
+      {
+        "item": "Ovos",
+        "quantidade": 2,
+        "unidade": "un",
+        "secao": "Laticínios"
+      },
+      {
+        "item": "Aveia em flocos",
+        "quantidade": 4,
+        "unidade": "colheres de sopa",
+        "secao": "Mercearia"
+      },
+      {
+        "item": "Leite",
+        "quantidade": 30,
+        "unidade": "ml",
+        "secao": "Laticínios",
+        "lista": false
+      },
+      {
+        "item": "Canela em pó",
+        "quantidade": 1,
+        "unidade": "colher de chá",
+        "secao": "Mercearia",
+        "lista": false
+      },
+      {
+        "item": "Fermento em pó",
+        "quantidade": 1,
+        "unidade": "colher de chá",
+        "secao": "Mercearia",
+        "lista": false
+      }
+    ],
+    "preparo": [
+      "Separe algumas rodelas de banana para a cobertura e amasse o restante em uma tigela. Use bananas bem maduras.",
+      "Bata os ovos e misture com a banana amassada.",
+      "Junte a aveia e o leite e misture.",
+      "Acrescente a canela e o fermento e mexa até ficar homogêneo.",
+      "Coloque a massa em uma forma de furo no meio ou em forminhas de silicone e distribua as rodelas de banana por cima.",
+      "Asse até dourar e ficar firme ao toque. Em forminhas na air fryer, a receita original pede 10 minutos a 160 °C."
+    ],
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/bolinho-de-banana-com-aveia-na-air-fryer/"
+    }
   }
 ]

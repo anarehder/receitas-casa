@@ -34,6 +34,7 @@ Cada receita tem um `id` (sem espaços nem acentos, é usado no endereço e no c
 - `secao` agrupa o ingrediente na lista de compras (Hortifrúti, Açougue, Laticínios, Mercearia, Padaria, Limpeza).
 - `"lista": false` deixa o ingrediente fora da lista de compras (coisas que sempre tem em casa, como sal e óleo).
 - `naHora` (opcional) são os passos para preparar algo que saiu do freezer, e `servir` é uma sugestão de acompanhamento.
+- `foto` (opcional) é o caminho de uma imagem em `assets/fotos/`, e `fonte` (opcional) é a receita original: `{ "nome": "Site", "url": "https://..." }`.
 
 ### Cardápio das semanas (`data/cardapio.json`)
 
