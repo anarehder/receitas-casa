@@ -1630,7 +1630,7 @@
     "id": "bolinho-de-banana-com-aveia",
     "nome": "Bolinho de banana com aveia",
     "categoria": "Lanche",
-    "tempo": 20,
+    "tempo": 30,
     "porcoes": 8,
     "descricao": "Sem açúcar nem farinha, com rodelas de banana por cima.",
     "foto": "assets/fotos/bolinho-de-banana-com-aveia.jpg",
@@ -1680,8 +1680,8 @@
       "Bata os ovos e misture com a banana amassada.",
       "Junte a aveia e o leite e misture.",
       "Acrescente a canela e o fermento e mexa até ficar homogêneo.",
-      "Coloque a massa em uma forma de furo no meio ou em forminhas de silicone e distribua as rodelas de banana por cima.",
-      "Asse até dourar e ficar firme ao toque. Em forminhas na air fryer, a receita original pede 10 minutos a 160 °C."
+      "Coloque a massa em uma forma de furo no meio e distribua as rodelas de banana por cima.",
+      "Asse no forno por 20 minutos, até dourar e ficar firme ao toque."
     ],
     "fonte": {
       "nome": "Receiteria",
