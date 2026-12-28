@@ -157,7 +157,7 @@ function renderIndice() {
   $("#sem-resultado").hidden = lista.length > 0;
 }
 
-const PLURAIS = { "colher de sopa": "colheres de sopa", fatia: "fatias", disco: "discos", dente: "dentes", caixa: "caixas", "xícara": "xícaras", colher: "colheres", lata: "latas", "maço": "maços", vidro: "vidros", pacote: "pacotes", bandeja: "bandejas", "pedaço": "pedaços" };
+const PLURAIS = { "colher de sopa": "colheres de sopa", "colher de chá": "colheres de chá", fatia: "fatias", disco: "discos", dente: "dentes", caixa: "caixas", "xícara": "xícaras", colher: "colheres", lata: "latas", "maço": "maços", vidro: "vidros", pacote: "pacotes", bandeja: "bandejas", "pedaço": "pedaços" };
 const SINGULARES = Object.fromEntries(Object.entries(PLURAIS).map(([s, p]) => [p, s]));
 const singular = (u) => SINGULARES[u] || u || "";
 
@@ -191,6 +191,7 @@ function renderReceita(id) {
         <span class="prato">${r.porcoes} porções</span>
       </div>
     </header>
+    ${r.foto ? `<img class="receita-foto" src="${esc(r.foto)}" alt="Foto de ${esc(r.nome)}">` : ""}
     <div class="receita-corpo">
       <section class="ingredientes" aria-labelledby="ing-titulo">
         <h2 id="ing-titulo">Ingredientes</h2>
@@ -202,6 +203,7 @@ function renderReceita(id) {
         ${r.naHora ? `<h2 class="na-hora">Na hora do lanche</h2>
         <ol>${r.naHora.map((p) => `<li><span>${esc(p)}</span></li>`).join("")}</ol>` : ""}
         ${r.servir ? `<p class="servir"><strong>Para servir:</strong> ${esc(r.servir)}</p>` : ""}
+        ${r.fonte ? `<p class="fonte">Adaptada de <a href="${esc(r.fonte.url)}" target="_blank" rel="noopener">${esc(r.fonte.nome)}</a>.</p>` : ""}
       </section>
     </div>`;
 }
